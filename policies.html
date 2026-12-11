@@ -1,367 +1,1317 @@
+
 <!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="Privacy Policy and Terms for Maxwell Software Solutions LLC." />
-  <title>Policies | Maxwell Software Solutions LLC</title>
+
+  <meta name="description" content="Privacy Policy, website terms, analytics preferences, and service policies for Maxwell Software Solutions LLC." />
+
+  <link rel="canonical" href="https://maxwellsoftwaresolutionsllc.com/policies.html" />
+
+  <title>Privacy Policy &amp; Terms | Maxwell Software Solutions LLC</title>
+
+  <!-- Social sharing metadata -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Privacy Policy &amp; Terms | Maxwell Software Solutions LLC" />
+  <meta property="og:description" content="Learn how Maxwell Software Solutions LLC handles information, website analytics, and service agreements." />
+  <meta property="og:url" content="https://maxwellsoftwaresolutionsllc.com/policies.html" />
+  <meta property="og:image" content="https://maxwellsoftwaresolutionsllc.com/assets/BannerLogo.png" />
+
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
 
   <style>
     :root{
       --bg:#0b1220;
       --text:rgba(255,255,255,.92);
-      --muted:rgba(255,255,255,.70);
-      --line:rgba(255,255,255,.10);
-      --panel:rgba(255,255,255,.03);
-      --panel2:rgba(0,0,0,.18);
+      --muted:rgba(255,255,255,.72);
+      --line:rgba(255,255,255,.12);
+      --panel:rgba(255,255,255,.04);
       --brand:#0ea5e9;
-      --shadow:0 10px 26px rgba(0,0,0,.28);
       --radius:18px;
-      --max: 980px;
+      --max:1120px;
+      --tap:44px;
     }
-    *{ box-sizing:border-box; }
-    html,body{ height:100%; scroll-behavior:smooth; }
+
+    *{
+      box-sizing:border-box;
+    }
+
+    html{
+      scroll-behavior:smooth;
+      scroll-padding-top:180px;
+    }
+
     body{
+      min-height:100vh;
       margin:0;
-      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;
+      font-family:ui-sans-serif, system-ui, -apple-system,
+        Segoe UI, Roboto, Helvetica, Arial;
       background:
-        radial-gradient(900px 500px at 15% 10%, rgba(14,165,233,.18), transparent 60%),
-        radial-gradient(900px 500px at 90% 0%, rgba(31,58,138,.22), transparent 55%),
+        radial-gradient(
+          1200px 600px at 10% 10%,
+          rgba(14,165,233,.20),
+          transparent 60%
+        ),
+        radial-gradient(
+          1200px 600px at 90% 0%,
+          rgba(31,58,138,.25),
+          transparent 55%
+        ),
         var(--bg);
       color:var(--text);
-      line-height:1.55;
+      line-height:1.6;
     }
-    a{ color:inherit; text-decoration:none; }
-    .container{ max-width: var(--max); margin:0 auto; padding: 0 20px; }
 
-    header{
-      position: sticky;
-      top:0;
-      z-index:50;
-      backdrop-filter: blur(12px);
-      background: rgba(11,18,32,.62);
-      border-bottom: 1px solid var(--line);
+    a{
+      color:inherit;
+      text-decoration:none;
     }
-    .topbar{
+
+    .container{
+      max-width:var(--max);
+      margin:0 auto;
+      padding:0 20px;
+    }
+
+    /* Accessibility */
+    .skip{
+      position:absolute;
+      left:-9999px;
+      top:12px;
+      padding:10px 12px;
+      border-radius:12px;
+      background:#111c30;
+      color:var(--text);
+      z-index:999;
+    }
+
+    .skip:focus{
+      left:12px;
+    }
+
+    :focus-visible{
+      outline:2px solid #38bdf8;
+      outline-offset:3px;
+      border-radius:8px;
+    }
+
+    /* Header */
+    header{
+      position:sticky;
+      top:0;
+      z-index:30;
+      backdrop-filter:blur(12px);
+      background:rgba(11,18,32,.85);
+      border-bottom:1px solid var(--line);
+    }
+
+    .nav{
       display:flex;
       align-items:center;
       justify-content:space-between;
+      padding:12px 0;
       gap:14px;
-      padding: 12px 0;
-      flex-wrap: wrap;
+      flex-wrap:wrap;
     }
+
     .brand{
       display:flex;
       align-items:center;
-      gap:10px;
-      min-width: 220px;
+      gap:12px;
+      min-width:240px;
     }
-    .mark{
-      width: 38px;
-      height: 38px;
-      border-radius: 12px;
-      border: 1px solid var(--line);
-      background: rgba(255,255,255,.04);
-      display:grid;
-      place-items:center;
-      font-weight: 800;
-      letter-spacing: .5px;
-      user-select:none;
+
+    .brand img{
+      width:40px;
+      height:40px;
+      object-fit:contain;
+      border-radius:10px;
+      background:rgba(255,255,255,.05);
+      border:1px solid var(--line);
+      flex:0 0 auto;
     }
-    .brandtext{ display:flex; flex-direction:column; line-height:1.1; }
-    .brandtext strong{ font-size: 14px; }
-    .brandtext span{ font-size: 12px; color: var(--muted); }
+
+    .brand .name{
+      display:flex;
+      flex-direction:column;
+      line-height:1.1;
+    }
+
+    .brand .name strong{
+      font-size:14px;
+      letter-spacing:.2px;
+    }
+
+    .brand .name span{
+      font-size:12px;
+      color:var(--muted);
+    }
 
     nav ul{
       list-style:none;
-      margin:0;
       padding:0;
+      margin:0;
       display:flex;
-      gap: 6px;
-      flex-wrap: wrap;
-    }
-    nav a{
-      font-size: 13px;
-      color: var(--muted);
-      padding: 8px 10px;
-      border-radius: 12px;
-      border: 1px solid transparent;
-      display:inline-block;
-    }
-    nav a:hover{
-      color: var(--text);
-      background: rgba(255,255,255,.04);
-      border-color: var(--line);
+      gap:6px;
+      flex-wrap:wrap;
+      justify-content:center;
+      align-items:center;
     }
 
+    nav a{
+      font-size:13px;
+      color:var(--muted);
+      padding:10px;
+      border-radius:12px;
+      border:1px solid transparent;
+      display:inline-flex;
+      align-items:center;
+      min-height:var(--tap);
+    }
+
+    nav a:hover{
+      color:var(--text);
+      border-color:var(--line);
+      background:rgba(255,255,255,.04);
+    }
+
+    /* Buttons */
     .btn{
       display:inline-flex;
       align-items:center;
       justify-content:center;
-      padding: 10px 14px;
-      border-radius: 14px;
-      border: 1px solid var(--line);
-      background: rgba(255,255,255,.05);
-      color: var(--text);
-      font-weight: 650;
-      font-size: 13px;
-      min-height: 42px;
+      padding:10px 14px;
+      border-radius:14px;
+      border:1px solid var(--line);
+      background:rgba(255,255,255,.05);
+      color:var(--text);
+      font-family:inherit;
+      font-weight:650;
+      font-size:13px;
+      min-height:var(--tap);
       cursor:pointer;
     }
+
     .btn.primary{
-      border-color: rgba(14,165,233,.40);
-      background: linear-gradient(135deg, rgba(14,165,233,.18), rgba(31,58,138,.18));
+      border-color:rgba(14,165,233,.35);
+      background:linear-gradient(
+        135deg,
+        rgba(14,165,233,.18),
+        rgba(31,58,138,.18)
+      );
     }
 
-    main{ padding: 42px 0 28px; }
+    .btn:hover{
+      border-color:rgba(255,255,255,.22);
+    }
+
+    /* Main page */
+    main{
+      padding:34px 0 40px;
+    }
+
+    .page-content{
+      max-width:980px;
+      margin:0 auto;
+    }
 
     .banner{
-      width: min(820px, 100%);
-      height: auto;
+      width:min(720px, 92%);
+      height:auto;
       display:block;
-      margin: 0 auto 18px;
+      margin:0 auto 18px;
     }
+
     h1{
-      margin: 10px 0 10px;
-      font-size: clamp(28px, 3.2vw, 44px);
-      line-height: 1.10;
-      letter-spacing: -.5px;
+      margin:0 0 10px;
+      font-size:clamp(28px, 3.2vw, 44px);
+      line-height:1.15;
+      letter-spacing:-.5px;
       text-align:center;
     }
+
     .lead{
-      margin: 0 auto 18px;
-      max-width: 75ch;
-      color: var(--muted);
-      font-size: 15px;
+      margin:0 auto 18px;
+      max-width:75ch;
+      color:var(--muted);
+      font-size:15px;
       text-align:center;
     }
 
-    .panel{
-      border: 1px solid rgba(255,255,255,.10);
-      background: var(--panel);
-      border-radius: 20px;
-      padding: 18px;
-      box-shadow: var(--shadow);
+    .effective{
+      margin:0 0 22px;
+      text-align:center;
+      color:var(--muted);
+      font-size:12px;
     }
 
+    /* Table of contents */
     .toc{
       display:flex;
-      gap: 10px;
-      flex-wrap: wrap;
-      margin: 14px 0 18px;
+      justify-content:center;
+      gap:10px;
+      flex-wrap:wrap;
+      margin:18px 0 24px;
     }
 
     .pill{
       display:inline-flex;
       align-items:center;
       justify-content:center;
-      padding: 8px 10px;
-      border-radius: 999px;
-      border: 1px solid rgba(255,255,255,.10);
-      background: rgba(255,255,255,.02);
-      color: var(--muted);
-      font-size: 12px;
-    }
-    .pill:hover{ color: var(--text); border-color: rgba(255,255,255,.18); }
-
-    h2{
-      margin: 18px 0 8px;
-      font-size: 16px;
-      letter-spacing: -.2px;
-    }
-    p{ margin: 0 0 10px; color: var(--muted); font-size: 13px; }
-    ul{ margin: 0 0 10px; padding-left: 18px; color: var(--muted); font-size: 13px; }
-    li{ margin: 6px 0; }
-
-    .smallnote{
-      margin-top: 12px;
-      color: var(--muted);
-      font-size: 12px;
+      padding:8px 12px;
+      min-height:44px;
+      border-radius:999px;
+      border:1px solid var(--line);
+      background:rgba(255,255,255,.03);
+      color:var(--muted);
+      font-size:12px;
     }
 
+    .pill:hover{
+      color:var(--text);
+      border-color:rgba(255,255,255,.22);
+    }
+
+    /* Policy sections */
+    .stack{
+      display:grid;
+      gap:16px;
+    }
+
+    .panel{
+      border:1px solid var(--line);
+      background:var(--panel);
+      border-radius:var(--radius);
+      padding:24px;
+    }
+
+    .panel h2{
+      margin:0 0 14px;
+      font-size:22px;
+      letter-spacing:-.3px;
+    }
+
+    .panel h3{
+      margin:22px 0 8px;
+      font-size:16px;
+    }
+
+    .panel p{
+      margin:0 0 12px;
+      color:var(--muted);
+      font-size:14px;
+    }
+
+    .panel ul{
+      margin:0 0 12px;
+      padding-left:20px;
+      color:var(--muted);
+      font-size:14px;
+    }
+
+    .panel li{
+      margin:8px 0;
+    }
+
+    .panel strong{
+      color:var(--text);
+    }
+
+    .panel a{
+      color:#bae6fd;
+      text-decoration:underline;
+      overflow-wrap:anywhere;
+    }
+
+    .panel p:last-child{
+      margin-bottom:0;
+    }
+
+    /* Footer */
     footer{
-      margin-top: 22px;
-      border-top: 1px solid var(--line);
-      color: var(--muted);
-      padding: 22px 0 40px;
+      padding:18px 0 38px;
+      border-top:1px solid var(--line);
+      color:var(--muted);
     }
-    .foot{
+
+    .footer-row{
       display:flex;
       align-items:center;
       justify-content:space-between;
-      gap: 14px;
-      flex-wrap: wrap;
-      font-size: 12px;
+      gap:14px;
+      flex-wrap:wrap;
+      font-size:12px;
     }
 
-    @media (max-width: 920px){
-      nav ul{ justify-content:flex-start; }
+    .footer-row a{
+      color:var(--muted);
+      overflow-wrap:anywhere;
+    }
+
+    .footer-row a:hover{
+      color:var(--text);
+    }
+
+    /* Analytics preferences */
+    .cookie-panel{
+      position:fixed;
+      bottom:16px;
+      right:16px;
+      left:16px;
+      max-width:560px;
+      max-height:calc(100vh - 32px);
+      overflow-y:auto;
+      margin-left:auto;
+      padding:18px;
+      background:#111c30;
+      border:1px solid var(--line);
+      border-radius:var(--radius);
+      z-index:100;
+      box-shadow:0 8px 30px rgba(0,0,0,.4);
+    }
+
+    .cookie-panel[hidden]{
+      display:none;
+    }
+
+    .cookie-panel h2{
+      margin:0 0 8px;
+      font-size:18px;
+    }
+
+    .cookie-panel p{
+      margin:0 0 12px;
+      font-size:14px;
+      color:var(--muted);
+    }
+
+    .cookie-panel a{
+      text-decoration:underline;
+    }
+
+    .cookie-actions{
+      display:flex;
+      gap:10px;
+      flex-wrap:wrap;
+    }
+
+    .cookie-settings{
+      font:inherit;
+      color:inherit;
+      background:none;
+      border:0;
+      padding:8px 0;
+      cursor:pointer;
+      text-decoration:underline;
+    }
+
+    /* Responsive layout */
+    @media (max-width:720px){
+
+      html{
+        scroll-padding-top:20px;
+      }
+
+      header{
+        position:relative;
+      }
+
+      .container{
+        padding:0 16px;
+      }
+
+      nav ul{
+        justify-content:flex-start;
+      }
+
+      .brand{
+        min-width:unset;
+      }
+
+      .nav .btn.primary{
+        width:100%;
+      }
+
+      main{
+        padding:26px 0 30px;
+      }
+
+      .panel{
+        padding:18px;
+      }
+    }
+
+    /* Reduced motion */
+    @media (prefers-reduced-motion:reduce){
+      html{
+        scroll-behavior:auto;
+      }
     }
   </style>
+
+  <!-- Prevent analytics before consent -->
+  <script>
+    window['ga-disable-G-11BPZ542SC'] = true;
+  </script>
+
 </head>
+
 <body>
+
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- Website header -->
   <header>
     <div class="container">
-      <div class="topbar">
-        <a class="brand" href="index.html" aria-label="Home">
-          <div class="mark">M</div>
-          <div class="brandtext">
+      <div class="nav">
+
+        <a class="brand"
+           href="/"
+           aria-label="Maxwell Software Solutions LLC home">
+
+          <img
+            src="assets/BusinessLogo.png"
+            width="40"
+            height="40"
+            alt="Maxwell Software Solutions LLC logo"
+          />
+
+          <div class="name">
             <strong>Maxwell Software Solutions LLC</strong>
             <span>Solution Software for Small Business</span>
           </div>
+
         </a>
 
         <nav aria-label="Primary">
           <ul>
-            <li><a href="index.html#services">Services</a></li>
-            <li><a href="index.html#projects">Project Types</a></li>
-            <li><a href="index.html#process">How We Work</a></li>
+            <li><a href="/">Home</a></li>
+            <li><a href="about.html">About</a></li>
             <li><a href="pricing.html">Pricing</a></li>
             <li><a href="quote.html">Get a Quote</a></li>
-            <li><a href="index.html#about">About</a></li>
-            <li><a href="index.html#contact">Contact</a></li>
           </ul>
         </nav>
 
-        <a class="btn primary" href="quote.html">Get a Quote</a>
+        <a class="btn primary" href="quote.html">
+          Get a Quote
+        </a>
+
       </div>
     </div>
   </header>
 
-  <main>
+  <!-- Main content -->
+  <main id="main" tabindex="-1">
     <div class="container">
-      <img class="banner" src="assets/BannerLogo.png" alt="Maxwell Software Solutions LLC" onerror="this.style.display='none';" />
+      <div class="page-content">
 
-      <h1>Policies</h1>
-      <p class="lead">
-        This page explains how we handle information, and the basic terms for using this website and engaging our services.
-      </p>
+        <img
+          class="banner"
+          src="assets/BannerLogo.png"
+          alt="Maxwell Software Solutions LLC"
+        />
 
-      <div class="panel">
-        <div class="toc" aria-label="On this page">
-          <a class="pill" href="#privacy">Privacy Policy</a>
-          <a class="pill" href="#terms">Terms of Service</a>
-          <a class="pill" href="#disclaimer">Disclaimer</a>
-          <a class="pill" href="#contact">Contact</a>
+        <h1>Privacy Policy &amp; Terms</h1>
+
+        <p class="lead">
+          Learn how Maxwell Software Solutions LLC handles
+          information, protects visitor privacy, and establishes
+          expectations for website use and professional services.
+        </p>
+
+        <p class="effective">
+          Last updated:
+          <time datetime="2026-12-11">
+            December 11, 2026
+          </time>
+        </p>
+
+        <!-- Table of contents -->
+        <nav class="toc" aria-label="On this page">
+
+          <a class="pill" href="#privacy">
+            Privacy Policy
+          </a>
+
+          <a class="pill" href="#analytics">
+            Analytics &amp; Cookies
+          </a>
+
+          <a class="pill" href="#terms">
+            Terms of Service
+          </a>
+
+          <a class="pill" href="#disclaimer">
+            Disclaimer
+          </a>
+
+          <a class="pill" href="#contact">
+            Contact
+          </a>
+
+        </nav>
+
+        <div class="stack">
+
+          <!-- Privacy policy -->
+          <section class="panel" id="privacy">
+
+            <h2>Privacy Policy</h2>
+
+            <p>
+              Maxwell Software Solutions LLC respects your
+              privacy. This policy explains what information
+              we collect through our business website, how
+              that information is used, and the choices
+              available to you.
+            </p>
+
+            <p>
+              This policy applies to the Maxwell Software
+              Solutions LLC business website. Separate
+              software products and applications may have
+              their own privacy policies.
+            </p>
+
+            <h3>Information We Collect</h3>
+
+            <ul>
+
+              <li>
+                <strong>Information you provide:</strong>
+                Your name, email address, business name
+                (optional), project requirements, and other
+                details you voluntarily provide when contacting
+                us or requesting a quote.
+              </li>
+
+              <li>
+                <strong>Website usage information:</strong>
+                When you accept optional analytics, information
+                about your website interactions may be collected,
+                including page visits, browser type, device
+                characteristics, approximate geographic location,
+                referral sources, and engagement information.
+              </li>
+
+              <li>
+                <strong>Technical information:</strong>
+                Website hosting providers may process technical
+                information, such as IP addresses and request
+                details, to deliver website content, maintain
+                security, and operate their services.
+              </li>
+
+            </ul>
+
+            <h3>How We Use Information</h3>
+
+            <ul>
+              <li>Respond to inquiries and quote requests.</li>
+
+              <li>
+                Prepare estimates and communicate project
+                requirements.
+              </li>
+
+              <li>
+                Deliver and support requested services.
+              </li>
+
+              <li>
+                Maintain website functionality and security.
+              </li>
+
+              <li>
+                Understand website usage and improve content
+                when visitors accept optional analytics.
+              </li>
+            </ul>
+
+            <h3>Sharing of Information</h3>
+
+            <p>
+              We do not sell your personal information.
+              Information may be shared with service providers
+              when necessary to operate our website, respond
+              to inquiries, deliver requested services, or
+              comply with legal obligations.
+            </p>
+
+            <p>
+              Service providers may process information
+              according to their own applicable privacy
+              policies and service terms.
+            </p>
+
+            <h3>Website Hosting</h3>
+
+            <p>
+              This website is hosted using GitHub Pages.
+              GitHub may process technical information
+              necessary to deliver and protect its hosting
+              services.
+            </p>
+
+            <p>
+              For additional information, review the
+              <a
+                href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement"
+                target="_blank"
+                rel="noopener noreferrer">
+                GitHub Privacy Statement
+              </a>.
+            </p>
+
+            <h3>Data Retention</h3>
+
+            <p>
+              Inquiry and project information is retained
+              as reasonably necessary for communication,
+              estimating, service delivery, ongoing support,
+              recordkeeping, and applicable legal obligations.
+            </p>
+
+            <p>
+              Analytics information is retained according
+              to the applicable Google Analytics property
+              settings and Google's service policies.
+            </p>
+
+            <h3>Your Privacy Choices</h3>
+
+            <p>
+              You may contact us to request access to,
+              correction of, or deletion of personal
+              information you have provided, subject to
+              applicable legal and recordkeeping requirements.
+            </p>
+
+            <p>
+              You may also decline optional website analytics
+              or change your analytics preferences at any time.
+            </p>
+
+            <h3>Information Security</h3>
+
+            <p>
+              We take reasonable steps to protect information.
+              However, no website, email communication, or
+              electronic storage method can be guaranteed
+              completely secure.
+            </p>
+
+            <p>
+              Please do not submit passwords, payment card
+              details, or other sensitive information through
+              general website inquiry forms.
+            </p>
+
+            <h3>Third-Party Links</h3>
+
+            <p>
+              This website may contain links to third-party
+              websites. Maxwell Software Solutions LLC is
+              not responsible for the privacy practices or
+              content of those websites.
+            </p>
+
+          </section>
+
+          <!-- Analytics and cookies -->
+          <section class="panel" id="analytics">
+
+            <h2>Analytics &amp; Cookies</h2>
+
+            <h3>Google Analytics</h3>
+
+            <p>
+              Maxwell Software Solutions LLC uses optional
+              Google Analytics 4 to understand how visitors
+              discover and interact with our business website.
+            </p>
+
+            <p>
+              Analytics helps us evaluate website performance,
+              identify useful content, and understand which
+              services generate visitor interest.
+            </p>
+
+            <p>
+              Our website is designed to load Google Analytics
+              only after you accept optional analytics through
+              the website's analytics preference controls.
+            </p>
+
+            <h3>Information Collected by Analytics</h3>
+
+            <p>
+              Depending on the applicable analytics settings,
+              Google Analytics may process information such as:
+            </p>
+
+            <ul>
+              <li>Pages visited and website interactions.</li>
+
+              <li>
+                Visit duration and engagement information.
+              </li>
+
+              <li>
+                Browser, operating system, and device type.
+              </li>
+
+              <li>Approximate geographic location.</li>
+
+              <li>
+                Traffic sources and referring websites.
+              </li>
+
+              <li>
+                Cookie identifiers and other technical
+                identifiers used for measurement.
+              </li>
+            </ul>
+
+            <p>
+              We do not intend to send names, email addresses,
+              project descriptions, or other personally
+              identifiable inquiry information to Google
+              Analytics.
+            </p>
+
+            <h3>Analytics Cookies</h3>
+
+            <p>
+              If you accept analytics, Google Analytics may
+              create cookies, including cookies beginning
+              with <strong>_ga</strong>, to help distinguish
+              visits and measure website interactions.
+            </p>
+
+            <p>
+              These cookies are optional and are not required
+              to access the website or request our services.
+            </p>
+
+            <h3>Saved Analytics Preferences</h3>
+
+            <p>
+              Your analytics choice is stored locally in your
+              browser so that the website can remember whether
+              you accepted or declined analytics.
+            </p>
+
+            <p>
+              This preference storage supports your privacy
+              choice and is separate from optional analytics
+              tracking.
+            </p>
+
+            <h3>Changing Your Preferences</h3>
+
+            <p>
+              You can accept or decline analytics at any time
+              using the Cookie preferences controls available
+              on the website.
+            </p>
+
+            <p>
+              Declining analytics disables future Google
+              Analytics measurement on pages using our
+              preference controls and attempts to remove
+              associated first-party analytics cookies.
+              It does not automatically delete information
+              previously collected.
+            </p>
+
+            <button
+              type="button"
+              class="btn"
+              id="policy-cookie-settings">
+              Manage Analytics Preferences
+            </button>
+
+            <h3>Additional Google Privacy Information</h3>
+
+            <ul>
+
+              <li>
+                <a
+                  href="https://policies.google.com/privacy"
+                  target="_blank"
+                  rel="noopener noreferrer">
+                  Google Privacy Policy
+                </a>
+              </li>
+
+              <li>
+                <a
+                  href="https://policies.google.com/technologies/partner-sites"
+                  target="_blank"
+                  rel="noopener noreferrer">
+                  How Google uses information from websites
+                  and applications that use its services
+                </a>
+              </li>
+
+              <li>
+                <a
+                  href="https://tools.google.com/dlpage/gaoptout"
+                  target="_blank"
+                  rel="noopener noreferrer">
+                  Google Analytics Opt-out Browser Add-on
+                </a>
+              </li>
+
+            </ul>
+
+          </section>
+
+          <!-- Terms of service -->
+          <section class="panel" id="terms">
+
+            <h2>Terms of Service</h2>
+
+            <p>
+              By using this website, you agree to the
+              applicable website terms described below.
+              Professional services may also be governed
+              by separate written agreements.
+            </p>
+
+            <h3>Website Use</h3>
+
+            <ul>
+
+              <li>
+                You may view and use this website for
+                informational purposes.
+              </li>
+
+              <li>
+                You agree not to misuse the website,
+                attempt unauthorized access, or disrupt
+                service availability.
+              </li>
+
+            </ul>
+
+            <h3>Estimates and Pricing</h3>
+
+            <ul>
+
+              <li>
+                Website pricing represents starting prices
+                or general ranges unless otherwise stated.
+              </li>
+
+              <li>
+                Final pricing is based on confirmed scope
+                and project requirements.
+              </li>
+
+              <li>
+                Work does not begin until a written
+                agreement or confirmation is in place.
+              </li>
+
+            </ul>
+
+            <h3>Project Delivery and Changes</h3>
+
+            <ul>
+
+              <li>
+                Projects are scoped clearly before work begins.
+              </li>
+
+              <li>
+                Requests outside the agreed scope may
+                require additional time and cost.
+              </li>
+
+              <li>
+                Project timelines may vary based on
+                client responsiveness and scope changes.
+              </li>
+
+            </ul>
+
+            <h3>Payments</h3>
+
+            <p>
+              Payment terms will be defined in the applicable
+              quote, invoice, or service agreement depending
+              on the engagement type.
+            </p>
+
+            <h3>Limitation of Liability</h3>
+
+            <p>
+              To the extent permitted by applicable law,
+              Maxwell Software Solutions LLC is not liable
+              for indirect or incidental damages related to
+              the use of this website or services.
+            </p>
+
+            <p>
+              Our liability is limited to the amount paid
+              for the specific services provided, unless
+              otherwise required by law.
+            </p>
+
+          </section>
+
+          <!-- Disclaimer -->
+          <section class="panel" id="disclaimer">
+
+            <h2>Disclaimer</h2>
+
+            <ul>
+
+              <li>
+                This website is provided "as is" for
+                informational purposes.
+              </li>
+
+              <li>
+                Website content may be updated at any time.
+              </li>
+
+              <li>
+                Technical guidance is provided based on
+                available information and does not guarantee
+                specific outcomes in every environment.
+              </li>
+
+            </ul>
+
+            <h3>Policy Updates</h3>
+
+            <p>
+              These policies may be updated as our services,
+              website functionality, or data collection
+              practices change.
+            </p>
+
+            <p>
+              The revision date displayed at the top of
+              this page identifies when these policies were
+              last updated.
+            </p>
+
+          </section>
+
+          <!-- Contact information -->
+          <section class="panel" id="contact">
+
+            <h2>Contact</h2>
+
+            <p>
+              If you have questions about these policies,
+              website analytics, or the handling of your
+              information, please contact us.
+            </p>
+
+            <p>
+              <strong>Maxwell Software Solutions LLC</strong>
+            </p>
+
+            <p>Ohio, United States</p>
+
+            <p>
+              Email:
+              <a href="mailto:softwaresolutionsmaxwell@gmail.com">
+                softwaresolutionsmaxwell@gmail.com
+              </a>
+            </p>
+
+            <p>
+              Website:
+              <a href="/">
+                maxwellsoftwaresolutionsllc.com
+              </a>
+            </p>
+
+            <a class="btn primary" href="quote.html">
+              Contact Us / Request a Quote
+            </a>
+
+          </section>
+
         </div>
-
-        <h2 id="privacy">Privacy Policy</h2>
-        <p><strong style="color:var(--text);">Effective date:</strong> <span id="effective"></span></p>
-
-        <p>
-          Maxwell Software Solutions LLC respects your privacy. This policy explains what information we collect, how it is used,
-          and the choices you have.
-        </p>
-
-        <h2>Information We Collect</h2>
-        <ul>
-          <li><strong style="color:var(--text);">Information you provide:</strong> Name, email, business name (optional), and project details when you contact us or request a quote.</li>
-          <li><strong style="color:var(--text);">Basic usage data:</strong> If hosting or analytics are used in the future, we may collect basic information such as browser type and page visits. (We will keep it minimal.)</li>
-        </ul>
-
-        <h2>How We Use Information</h2>
-        <ul>
-          <li>To respond to your inquiries and provide estimates</li>
-          <li>To deliver and support services you request</li>
-          <li>To improve website content and performance</li>
-        </ul>
-
-        <h2>Sharing of Information</h2>
-        <p>
-          We do not sell your information. We may share information only when necessary to deliver services (for example, a hosting provider),
-          or when required by law.
-        </p>
-
-        <h2>Data Retention</h2>
-        <p>
-          We keep inquiry information only as long as needed for communication, estimating, and ongoing support. You may request deletion
-          of your information by contacting us.
-        </p>
-
-        <h2>Security</h2>
-        <p>
-          We take reasonable steps to protect your information. However, no website or email communication can be guaranteed 100% secure.
-          For sensitive information, we will recommend more secure methods of communication when appropriate.
-        </p>
-
-        <h2>Third-Party Links</h2>
-        <p>
-          This website may contain links to third-party websites. We are not responsible for the privacy practices of those websites.
-        </p>
-
-        <h2 id="terms">Terms of Service</h2>
-        <p>
-          By using this website, you agree to the terms below.
-        </p>
-
-        <h2>Website Use</h2>
-        <ul>
-          <li>You may view and use this website for informational purposes.</li>
-          <li>You agree not to misuse the website, attempt unauthorized access, or disrupt service availability.</li>
-        </ul>
-
-        <h2>Estimates and Pricing</h2>
-        <ul>
-          <li>All pricing shown on the website is provided as starting prices or general ranges unless stated otherwise.</li>
-          <li>Final pricing is based on confirmed scope and requirements.</li>
-          <li>Work does not begin until a written agreement or confirmation is in place.</li>
-        </ul>
-
-        <h2>Project Delivery and Changes</h2>
-        <ul>
-          <li>Projects are scoped clearly before work begins.</li>
-          <li>Requests outside the agreed scope may require additional time and cost.</li>
-          <li>Timelines may vary based on client responsiveness and scope changes.</li>
-        </ul>
-
-        <h2>Payments</h2>
-        <p>
-          Payment terms will be defined in a quote, invoice, or service agreement depending on the engagement type.
-        </p>
-
-        <h2>Limitation of Liability</h2>
-        <p>
-          Maxwell Software Solutions LLC is not liable for indirect or incidental damages related to the use of this website or services.
-          Our liability is limited to the amount paid for the specific services provided, unless otherwise required by law.
-        </p>
-
-        <h2 id="disclaimer">Disclaimer</h2>
-        <ul>
-          <li>This website is provided “as is” for informational purposes.</li>
-          <li>Content may be updated at any time without notice.</li>
-          <li>Technical guidance is provided based on available information and does not guarantee specific outcomes in every environment.</li>
-        </ul>
-
-        <h2 id="contact">Contact</h2>
-        <p>
-          If you have questions about these policies, contact:
-        </p>
-        <p>
-          <strong style="color:var(--text);">Maxwell Software Solutions LLC</strong><br />
-          Email: <a href="mailto:softwaresolutionsmaxwell@gmail.com">softwaresolutionsmaxwell@gmail.com</a>
-        </p>
-
-        <p class="smallnote">
-          Note: These policies are intended for a small business launch website and may be updated as services expand or if additional data collection tools are added.
-        </p>
       </div>
-
-      <footer>
-        <div class="foot">
-          <div>Maxwell Software Solutions LLC | Ohio</div>
-          <div>softwaresolutionsmaxwell@gmail.com</div>
-          <div>© <span id="year"></span> Maxwell Software Solutions LLC</div>
-        </div>
-      </footer>
     </div>
   </main>
 
+  <!-- Website footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-row">
+
+        <div>
+          Maxwell Software Solutions LLC · Ohio ·
+          Small Business Websites &amp; Software
+        </div>
+
+        <div>
+          <a href="mailto:softwaresolutionsmaxwell@gmail.com">
+            softwaresolutionsmaxwell@gmail.com
+          </a>
+        </div>
+
+        <div>
+
+          <a href="about.html">About</a> ·
+
+          <a href="policies.html" aria-current="page">
+            Policies
+          </a> ·
+
+          <button
+            type="button"
+            class="cookie-settings"
+            id="cookie-settings">
+            Cookie preferences
+          </button> ·
+
+          © <span id="year"></span>
+          Maxwell Software Solutions LLC
+
+        </div>
+
+      </div>
+    </div>
+  </footer>
+
+  <!-- Analytics preferences panel -->
+  <section
+    class="cookie-panel"
+    id="cookie-panel"
+    aria-labelledby="cookie-title"
+    hidden>
+
+    <h2 id="cookie-title">
+      Analytics preferences
+    </h2>
+
+    <p>
+      Optional Google Analytics helps us understand website
+      visits. You can accept or decline analytics and change
+      your choice at any time. See our
+      <a href="#analytics">analytics policy</a>.
+    </p>
+
+    <div class="cookie-actions">
+
+      <button
+        type="button"
+        class="btn"
+        id="analytics-accept">
+        Accept analytics
+      </button>
+
+      <button
+        type="button"
+        class="btn"
+        id="analytics-decline">
+        Decline analytics
+      </button>
+
+    </div>
+
+  </section>
+
+  <!-- Automatic copyright year -->
   <script>
-    document.getElementById('year').textContent = new Date().getFullYear();
-    // Set effective date to today's date (local)
-    const d = new Date();
-    const opts = { year:'numeric', month:'long', day:'numeric' };
-    document.getElementById('effective').textContent = d.toLocaleDateString(undefined, opts);
+    document.getElementById('year').textContent =
+      new Date().getFullYear();
   </script>
+
+  <!-- Google Analytics consent management -->
+  <script>
+    (() => {
+
+      const id = 'G-11BPZ542SC';
+      const key = 'mss-analytics-consent-v1';
+
+      const panel =
+        document.getElementById('cookie-panel');
+
+      const settings =
+        document.getElementById('cookie-settings');
+
+      const policySettings =
+        document.getElementById('policy-cookie-settings');
+
+      const acceptButton =
+        document.getElementById('analytics-accept');
+
+      const declineButton =
+        document.getElementById('analytics-decline');
+
+      let choice = null;
+      let loaded = false;
+      let previousFocus = null;
+
+      /* Retrieve saved visitor preference */
+      try {
+        choice = localStorage.getItem(key);
+      } catch (_) {}
+
+      /* Enable Google Analytics */
+      function enable() {
+
+        window['ga-disable-' + id] = false;
+
+        if (loaded) return;
+
+        loaded = true;
+
+        window.dataLayer = window.dataLayer || [];
+
+        window.gtag = function(){
+          window.dataLayer.push(arguments);
+        };
+
+        window.gtag('js', new Date());
+
+        window.gtag('config', id, {
+          allow_google_signals: false,
+          allow_ad_personalization_signals: false
+        });
+
+        const script =
+          document.createElement('script');
+
+        script.async = true;
+
+        script.src =
+          'https://www.googletagmanager.com/gtag/js?id=' + id;
+
+        script.onerror = () => {
+          loaded = false;
+          script.remove();
+        };
+
+        document.head.appendChild(script);
+      }
+
+      /* Disable analytics and remove GA cookies */
+      function disable() {
+
+        window['ga-disable-' + id] = true;
+
+        for (const item of document.cookie.split(';')) {
+
+          const name = item.split('=')[0].trim();
+
+          if (
+            name === '_ga' ||
+            name.startsWith('_ga_')
+          ) {
+
+            for (const domain of [
+              '',
+              '; domain=' + location.hostname,
+              '; domain=.' + location.hostname
+            ]) {
+
+              document.cookie =
+                name + '=; Max-Age=0; path=/' + domain;
+            }
+          }
+        }
+      }
+
+      /* Save visitor preference */
+      function choose(value) {
+
+        choice = value;
+
+        try {
+          localStorage.setItem(key, value);
+        } catch (_) {}
+
+        if (value === 'accepted') {
+          enable();
+        } else {
+          disable();
+        }
+
+        panel.hidden = true;
+
+        if (previousFocus) {
+          previousFocus.focus();
+        }
+      }
+
+      /* Open preferences */
+      function openPreferences() {
+
+        previousFocus = document.activeElement;
+
+        panel.hidden = false;
+
+        acceptButton.focus();
+      }
+
+      /* Accept analytics */
+      acceptButton.addEventListener('click', () => {
+        choose('accepted');
+      });
+
+      /* Decline analytics */
+      declineButton.addEventListener('click', () => {
+        choose('declined');
+      });
+
+      /* Footer preference controls */
+      settings.addEventListener(
+        'click',
+        openPreferences
+      );
+
+      /* Privacy policy preference controls */
+      policySettings.addEventListener(
+        'click',
+        openPreferences
+      );
+
+      /* Apply saved preference on page load */
+      if (choice === 'accepted') {
+        enable();
+      } else if (choice === 'declined') {
+        disable();
+      } else {
+        disable();
+        panel.hidden = false;
+      }
+
+      /* Respond to preference changes in another tab */
+      window.addEventListener('storage', event => {
+
+        if (event.key !== key) return;
+
+        choice = event.newValue;
+
+        if (choice === 'accepted') {
+
+          enable();
+          panel.hidden = true;
+
+        } else {
+
+          disable();
+          panel.hidden = choice === 'declined';
+        }
+
+      });
+
+    })();
+  </script>
+
 </body>
 </html>
