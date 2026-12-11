@@ -1,12 +1,46 @@
+
 <!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="About Maxwell Software Solutions LLC – small business websites, practical software tools, and IT consulting founded by a developer with formal education in computer science, programming, and IT support." />
+
+  <meta name="description" content="Learn about Maxwell Software Solutions LLC, an Ohio-based software development business providing affordable websites, custom software, workflow automation, and IT consulting for small businesses." />
+
+  <link rel="canonical" href="https://maxwellsoftwaresolutionsllc.com/about.html" />
+
   <title>About | Maxwell Software Solutions LLC</title>
 
-  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <!-- Social sharing metadata -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="About | Maxwell Software Solutions LLC" />
+  <meta property="og:description" content="Learn about our founder, technical background, software projects, and approach to helping small businesses." />
+  <meta property="og:url" content="https://maxwellsoftwaresolutionsllc.com/about.html" />
+  <meta property="og:image" content="https://maxwellsoftwaresolutionsllc.com/assets/BannerLogo.png" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+
+  <!-- Structured data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AboutPage",
+    "name": "About Maxwell Software Solutions LLC",
+    "url": "https://maxwellsoftwaresolutionsllc.com/about.html",
+    "mainEntity": {
+      "@type": "Organization",
+      "name": "Maxwell Software Solutions LLC",
+      "url": "https://maxwellsoftwaresolutionsllc.com/",
+      "logo": "https://maxwellsoftwaresolutionsllc.com/assets/BusinessLogo.png",
+      "email": "softwaresolutionsmaxwell@gmail.com",
+      "founder": {
+        "@type": "Person",
+        "name": "Branden Maxwell"
+      }
+    }
+  }
+  </script>
 
   <style>
     :root{
@@ -15,290 +49,966 @@
       --muted:rgba(255,255,255,.72);
       --line:rgba(255,255,255,.12);
       --radius:18px;
-      --max: 980px;
+      --max:1120px;
       --tap:44px;
-      --focus: rgba(14,165,233,.55);
+      --focus:rgba(14,165,233,.55);
     }
 
-    *{ box-sizing:border-box; }
-    html,body{ height:100%; }
-    html{ scroll-behavior:smooth; }
+    *{
+      box-sizing:border-box;
+    }
+
+    html{
+      scroll-behavior:smooth;
+    }
+
     body{
+      min-height:100vh;
       margin:0;
-      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;
+      font-family:ui-sans-serif, system-ui, -apple-system,
+        Segoe UI, Roboto, Helvetica, Arial;
       background:
-        radial-gradient(1200px 600px at 10% 10%, rgba(14,165,233,.20), transparent 60%),
-        radial-gradient(1200px 600px at 90% 0%, rgba(31,58,138,.25), transparent 55%),
+        radial-gradient(
+          1200px 600px at 10% 10%,
+          rgba(14,165,233,.20),
+          transparent 60%
+        ),
+        radial-gradient(
+          1200px 600px at 90% 0%,
+          rgba(31,58,138,.25),
+          transparent 55%
+        ),
         var(--bg);
       color:var(--text);
       line-height:1.6;
     }
 
-    a{ color:inherit; text-decoration:none; }
-    a:hover{ color: var(--text); }
+    a{
+      color:inherit;
+      text-decoration:none;
+    }
 
-    .container{ max-width:var(--max); margin:0 auto; padding:0 20px; }
+    a:hover{
+      color:var(--text);
+    }
+
+    .container{
+      max-width:var(--max);
+      margin:0 auto;
+      padding:0 20px;
+    }
 
     /* Accessibility */
     .skip{
-      position:absolute; left:-999px; top:12px;
-      padding:10px 12px; border-radius:12px;
+      position:absolute;
+      left:-9999px;
+      top:12px;
+      padding:10px 12px;
+      border-radius:12px;
       border:1px solid var(--line);
       background:rgba(0,0,0,.85);
       color:var(--text);
       z-index:999;
     }
-    .skip:focus{ left:12px; outline:none; box-shadow:0 0 0 3px var(--focus); }
-    :focus-visible{
+
+    .skip:focus{
+      left:12px;
       outline:none;
       box-shadow:0 0 0 3px var(--focus);
-      border-radius:12px;
+    }
+
+    :focus-visible{
+      outline:2px solid #38bdf8;
+      outline-offset:3px;
+      border-radius:8px;
     }
 
     /* Header */
     header{
-      position: sticky; top:0; z-index:30;
-      backdrop-filter: blur(12px);
-      background: rgba(11,18,32,.72);
-      border-bottom: 1px solid var(--line);
+      position:sticky;
+      top:0;
+      z-index:30;
+      backdrop-filter:blur(12px);
+      background:rgba(11,18,32,.85);
+      border-bottom:1px solid var(--line);
     }
+
     .nav{
-      display:flex; align-items:center; justify-content:space-between;
-      padding:12px 0; gap:14px; flex-wrap:wrap;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      padding:12px 0;
+      gap:14px;
+      flex-wrap:wrap;
     }
+
     .brand{
-      display:flex; align-items:center; gap:12px;
-      min-width: 240px;
+      display:flex;
+      align-items:center;
+      gap:12px;
+      min-width:240px;
     }
+
     .brand img{
-      width:40px; height:40px; object-fit:contain;
+      width:40px;
+      height:40px;
+      object-fit:contain;
       border-radius:10px;
       background:rgba(255,255,255,.05);
       border:1px solid var(--line);
       flex:0 0 auto;
     }
-    .brand .name{ display:flex; flex-direction:column; line-height:1.1; }
-    .brand .name strong{ font-size:14px; letter-spacing:.2px; }
-    .brand .name span{ font-size:12px; color:var(--muted); }
+
+    .brand .name{
+      display:flex;
+      flex-direction:column;
+      line-height:1.1;
+    }
+
+    .brand .name strong{
+      font-size:14px;
+      letter-spacing:.2px;
+    }
+
+    .brand .name span{
+      font-size:12px;
+      color:var(--muted);
+    }
 
     nav ul{
-      list-style:none; padding:0; margin:0;
-      display:flex; gap:6px; flex-wrap:wrap;
-      justify-content:center; align-items:center;
-    }
-    nav a{
-      font-size:13px; color:var(--muted);
-      padding:10px 10px; border-radius:12px;
-      border:1px solid transparent;
-      display:inline-block; min-height:var(--tap);
-    }
-    nav a:hover{ color:var(--text); border-color:var(--line); background:rgba(255,255,255,.04); }
-    nav a[aria-current="page"]{
-      color:var(--text);
-      border-color: rgba(255,255,255,.18);
-      background: rgba(255,255,255,.05);
+      list-style:none;
+      padding:0;
+      margin:0;
+      display:flex;
+      gap:6px;
+      flex-wrap:wrap;
+      justify-content:center;
+      align-items:center;
     }
 
+    nav a{
+      font-size:13px;
+      color:var(--muted);
+      padding:10px;
+      border-radius:12px;
+      border:1px solid transparent;
+      display:inline-flex;
+      align-items:center;
+      min-height:var(--tap);
+    }
+
+    nav a:hover{
+      color:var(--text);
+      border-color:var(--line);
+      background:rgba(255,255,255,.04);
+    }
+
+    nav a[aria-current="page"]{
+      color:var(--text);
+      border-color:rgba(255,255,255,.18);
+      background:rgba(255,255,255,.05);
+    }
+
+    /* Buttons */
     .btn{
-      display:inline-flex; align-items:center; justify-content:center;
-      padding:10px 14px; border-radius:14px;
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      padding:10px 14px;
+      border-radius:14px;
       border:1px solid var(--line);
       background:rgba(255,255,255,.05);
       color:var(--text);
-      font-weight:650; font-size:13px;
+      font-family:inherit;
+      font-weight:650;
+      font-size:13px;
       min-height:var(--tap);
       cursor:pointer;
-      white-space: nowrap;
+      white-space:nowrap;
     }
-    .btn.primary{
-      border-color: rgba(14,165,233,.35);
-      background: linear-gradient(135deg, rgba(14,165,233,.18), rgba(31,58,138,.18));
-    }
-    .btn:hover{ border-color: rgba(255,255,255,.22); }
 
-    /* Page */
-    main{ padding: 34px 0 40px; }
+    .btn.primary{
+      border-color:rgba(14,165,233,.35);
+      background:linear-gradient(
+        135deg,
+        rgba(14,165,233,.18),
+        rgba(31,58,138,.18)
+      );
+    }
+
+    .btn:hover{
+      border-color:rgba(255,255,255,.22);
+    }
+
+    /* Main page */
+    main{
+      padding:34px 0 40px;
+    }
+
+    .page-content{
+      max-width:980px;
+      margin:0 auto;
+    }
+
     h1{
       margin:0 0 10px;
-      font-size: clamp(28px, 3vw, 40px);
+      font-size:clamp(28px, 3vw, 40px);
       letter-spacing:-.5px;
+      line-height:1.2;
     }
+
     .lead{
       margin:0;
       color:var(--muted);
       font-size:14px;
-      max-width: 85ch;
+      max-width:85ch;
     }
 
-    .stack{ display:grid; gap: 14px; margin-top: 18px; }
+    .stack{
+      display:grid;
+      gap:14px;
+      margin-top:18px;
+    }
 
     .card{
       padding:20px;
       border-radius:var(--radius);
       border:1px solid var(--line);
-      background: rgba(255,255,255,.04);
+      background:rgba(255,255,255,.04);
     }
 
     h2{
-      margin: 0 0 8px;
-      font-size: 16px;
+      margin:0 0 8px;
+      font-size:18px;
       letter-spacing:-.2px;
     }
 
-    p{ margin:0 0 12px; color:var(--muted); font-size:14px; }
-    p:last-child{ margin-bottom:0; }
-
-    ul{
-      margin: 10px 0 0;
-      padding-left: 18px;
-      color: var(--muted);
-      font-size: 14px;
+    h3{
+      margin:18px 0 8px;
+      font-size:14px;
+      color:var(--text);
     }
-    li{ margin: 6px 0; }
+
+    .card p{
+      margin:0 0 12px;
+      color:var(--muted);
+      font-size:14px;
+    }
+
+    .card p:last-child{
+      margin-bottom:0;
+    }
+
+    .card ul{
+      margin:10px 0 0;
+      padding-left:18px;
+      color:var(--muted);
+      font-size:14px;
+    }
+
+    .card li{
+      margin:6px 0;
+    }
+
+    .card strong{
+      color:var(--text);
+    }
 
     .ctaRow{
       display:flex;
       gap:10px;
       flex-wrap:wrap;
-      margin-top: 10px;
+      margin-top:10px;
     }
 
-    footer{
-      margin-top: 28px;
-      padding: 18px 0 38px;
-      border-top: 1px solid var(--line);
-      color: var(--muted);
+    /* Product information */
+    .product-label{
+      display:inline-block;
+      margin-bottom:10px;
+      padding:4px 10px;
+      border:1px solid rgba(14,165,233,.25);
+      border-radius:8px;
+      background:rgba(14,165,233,.08);
+      color:#bae6fd;
+      font-size:12px;
     }
+
+    /* Footer */
+    footer{
+      padding:18px 0 38px;
+      border-top:1px solid var(--line);
+      color:var(--muted);
+    }
+
     .footer-row{
       display:flex;
       align-items:center;
       justify-content:space-between;
       gap:14px;
       flex-wrap:wrap;
-      font-size: 12px;
+      font-size:12px;
     }
-    .footer-row a{ color: var(--muted); }
-    .footer-row a:hover{ color: var(--text); }
 
-    @media (max-width: 720px){
-      nav ul{ justify-content:flex-start; }
-      .brand{ min-width: unset; }
+    .footer-row a{
+      color:var(--muted);
+      overflow-wrap:anywhere;
+    }
+
+    .footer-row a:hover{
+      color:var(--text);
+    }
+
+    /* Analytics preferences */
+    .cookie-panel{
+      position:fixed;
+      bottom:16px;
+      right:16px;
+      left:16px;
+      max-width:560px;
+      max-height:calc(100vh - 32px);
+      overflow-y:auto;
+      margin-left:auto;
+      padding:18px;
+      background:#111c30;
+      border:1px solid var(--line);
+      border-radius:var(--radius);
+      z-index:100;
+      box-shadow:0 8px 30px rgba(0,0,0,.4);
+    }
+
+    .cookie-panel[hidden]{
+      display:none;
+    }
+
+    .cookie-panel h2{
+      margin:0 0 8px;
+      font-size:18px;
+    }
+
+    .cookie-panel p{
+      margin:0 0 12px;
+      font-size:14px;
+      color:var(--muted);
+    }
+
+    .cookie-panel a{
+      text-decoration:underline;
+    }
+
+    .cookie-actions{
+      display:flex;
+      gap:10px;
+      flex-wrap:wrap;
+    }
+
+    .cookie-settings{
+      font:inherit;
+      color:inherit;
+      background:none;
+      border:0;
+      padding:8px 0;
+      cursor:pointer;
+      text-decoration:underline;
+    }
+
+    /* Responsive layout */
+    @media (max-width:720px){
+
+      .container{
+        padding:0 16px;
+      }
+
+      nav ul{
+        justify-content:flex-start;
+      }
+
+      .brand{
+        min-width:unset;
+      }
+
+      .nav .btn.primary{
+        width:100%;
+      }
+
+      main{
+        padding:26px 0 30px;
+      }
+
+      .card{
+        padding:16px;
+      }
+    }
+
+    /* Reduced motion */
+    @media (prefers-reduced-motion:reduce){
+      html{
+        scroll-behavior:auto;
+      }
     }
   </style>
+
+  <!-- Prevent analytics before consent -->
+  <script>
+    window['ga-disable-G-11BPZ542SC'] = true;
+  </script>
+
 </head>
 
 <body>
+
+  <!-- Accessibility skip link -->
   <a class="skip" href="#main">Skip to content</a>
 
+  <!-- Website header -->
   <header>
     <div class="container">
       <div class="nav">
-        <a class="brand" href="index.html" aria-label="Maxwell Software Solutions LLC home">
-          <img src="assets/BusinessLogo.png" alt="Maxwell Software Solutions LLC logo" />
+
+        <a class="brand"
+           href="/"
+           aria-label="Maxwell Software Solutions LLC home">
+
+          <img
+            src="assets/BusinessLogo.png"
+            width="40"
+            height="40"
+            alt="Maxwell Software Solutions LLC logo"
+          />
+
           <div class="name">
             <strong>Maxwell Software Solutions LLC</strong>
             <span>Solution Software for Small Business</span>
           </div>
+
         </a>
 
         <nav aria-label="Primary">
           <ul>
-            <li><a href="pricing.html">Pricing</a></li>
-            <li><a href="quote.html">Get a Quote</a></li>
-            <li><a href="about.html" aria-current="page">About</a></li>
+            <li>
+              <a href="/">Home</a>
+            </li>
+            <li>
+              <a href="about.html" aria-current="page">About</a>
+            </li>
+            <li>
+              <a href="pricing.html">Pricing</a>
+            </li>
+            <li>
+              <a href="quote.html">Get a Quote</a>
+            </li>
           </ul>
         </nav>
 
-        <a class="btn primary" href="quote.html">Get a Quote</a>
+        <a class="btn primary" href="quote.html">
+          Get a Quote
+        </a>
+
       </div>
     </div>
   </header>
 
-  <main id="main">
+  <!-- Main content -->
+  <main id="main" tabindex="-1">
     <div class="container">
-      <h1>About</h1>
-      <p class="lead">
-        Maxwell Software Solutions LLC helps small businesses launch clean, mobile-friendly websites and build practical tools
-        that support real workflows. My focus is simple: clear communication, transparent scope, and solutions that are easy to maintain.
-      </p>
+      <div class="page-content">
 
-      <div class="stack">
-        <div class="card">
-          <h2>Founder Statement</h2>
-          <p>
-            I started Maxwell Software Solutions LLC to give small businesses a straightforward way to get professional results
-            without unnecessary complexity. Whether it’s a small website, a lightweight internal tool, or technical guidance,
-            I aim to keep projects clear, affordable, and easy to support over time.
-          </p>
-          <p>
-            Clients can start with a simple package and expand as needed—so the solution stays aligned with actual business needs.
-          </p>
+        <h1>About Maxwell Software Solutions LLC</h1>
 
-          <div class="ctaRow">
-            <a class="btn primary" href="quote.html">Request a Quote</a>
-            <a class="btn" href="pricing.html">View Pricing</a>
-          </div>
-        </div>
+        <p class="lead">
+          Maxwell Software Solutions LLC helps small businesses
+          launch clean, mobile-friendly websites and build
+          practical software tools that support real workflows.
+          My focus is simple: clear communication, transparent
+          scope, and solutions that are easy to maintain.
+        </p>
 
-        <div class="card">
-          <h2>Education</h2>
-          <p><strong style="color: var(--text);">Associate Degrees</strong></p>
-          <ul>
-            <li>Associate of Technical Studies in Information Technology (Computer Science focus) – Dec 2025</li>
-            <li>Associate of Business in Computer Programming and Database – Dec 2025</li>
-            <li>Associate of Business in Help Desk and Computer Support – Dec 2024</li>
-          </ul>
+        <div class="stack">
 
-          <p style="margin-top:14px;"><strong style="color: var(--text);">Career & Technical Certificates (CECs)</strong></p>
-          <ul>
-            <li>Artificial Intelligence Fundamentals – Dec 2024</li>
-            <li>Artificial Intelligence – Dec 2024</li>
-            <li>Computer Maintenance and Desktop Support – Dec 2024</li>
-            <li>Help Desk and Computer Support Specialist – Dec 2024</li>
-            <li>Microsoft SQL Server – Dec 2024</li>
-            <li>Computer Science – Dec 2025</li>
-            <li>Java Programming – Dec 2025</li>
-            <li>C++ Programming – Dec 2025</li>
-            <li>Database Systems – Dec 2025</li>
-          </ul>
-        </div>
+          <!-- Founder statement -->
+          <section class="card">
 
-        <div class="card">
-          <h2>Personal & Portfolio Projects</h2>
-          <p>
-            I actively build and maintain portfolio projects to keep skills sharp and validate new tools before recommending them to clients.
-          </p>
-          <p>
-            One example is <strong style="color: var(--text);">Catch Keeper</strong>—a custom application designed to help anglers log catches,
-            track conditions, and organize fishing data. Projects like this provide a practical environment to test workflows, databases,
-            UI patterns, and deployment approaches.
-          </p>
-          <p>
-            Portfolio projects are developed independently and do not interfere with client timelines or service delivery.
-          </p>
-        </div>
+            <h2>Founder Statement</h2>
 
-        <div class="card">
-          <h2>How I Work</h2>
-          <p>
-            I take a service-first approach: confirm scope, build with maintainability in mind, and deliver with clear handoff and optional support.
-            If you’re not sure what you need, I’ll help you choose the simplest option that meets your goals.
-          </p>
+            <p>
+              My name is <strong>Branden Maxwell</strong>,
+              founder of Maxwell Software Solutions LLC.
+            </p>
+
+            <p>
+              I started Maxwell Software Solutions LLC to give
+              small businesses a straightforward way to access
+              professional software solutions without unnecessary
+              complexity or overwhelming costs.
+            </p>
+
+            <p>
+              Whether it is a small business website, an internal
+              software tool, workflow automation, database support,
+              or technical guidance, my goal is to keep projects
+              clear, affordable, and easy to support over time.
+            </p>
+
+            <p>
+              Clients can start with a simple package and expand
+              as needed, so the solution stays aligned with actual
+              business needs.
+            </p>
+
+            <div class="ctaRow">
+
+              <a class="btn primary" href="quote.html">
+                Request a Quote
+              </a>
+
+              <a class="btn" href="pricing.html">
+                View Pricing
+              </a>
+
+            </div>
+
+          </section>
+
+          <!-- Education -->
+          <section class="card">
+
+            <h2>Education &amp; Technical Background</h2>
+
+            <p>
+              My educational background includes computer
+              programming, database systems, information
+              technology, artificial intelligence, and
+              technical support.
+            </p>
+
+            <h3>Completed Associate Degrees</h3>
+
+            <ul>
+              <li>
+                Associate of Applied Business in Computer
+                Programming and Database – December 2025
+              </li>
+
+              <li>
+                Associate of Applied Business in Help Desk
+                and Computer Support – December 2024
+              </li>
+            </ul>
+
+            <h3>Additional Academic Coursework</h3>
+
+            <ul>
+              <li>
+                Information Technology with a Computer Science
+                focus
+              </li>
+            </ul>
+
+            <h3>Career &amp; Technical Certificates</h3>
+
+            <ul>
+              <li>
+                Artificial Intelligence Fundamentals – December 2024
+              </li>
+
+              <li>
+                Artificial Intelligence – December 2024
+              </li>
+
+              <li>
+                Computer Maintenance and Desktop Support –
+                December 2024
+              </li>
+
+              <li>
+                Help Desk and Computer Support Specialist –
+                December 2024
+              </li>
+
+              <li>
+                Microsoft SQL Server – December 2024
+              </li>
+
+              <li>
+                Computer Science – December 2025
+              </li>
+
+              <li>
+                Java Programming – December 2025
+              </li>
+
+              <li>
+                C++ Programming – December 2025
+              </li>
+
+              <li>
+                Database Systems – December 2025
+              </li>
+            </ul>
+
+          </section>
+
+          <!-- Technical capabilities -->
+          <section class="card">
+
+            <h2>Technical Capabilities</h2>
+
+            <p>
+              My technical background allows me to approach
+              business problems from both a software development
+              and technical support perspective.
+            </p>
+
+            <ul>
+              <li>Responsive website development</li>
+              <li>Custom web and desktop applications</li>
+              <li>Database design and development</li>
+              <li>Business workflow automation</li>
+              <li>Software integration and troubleshooting</li>
+              <li>Computer and technical support</li>
+              <li>Application maintenance and documentation</li>
+            </ul>
+
+          </section>
+
+          <!-- Software projects -->
+          <section class="card">
+
+            <h2>Software Products &amp; Portfolio Projects</h2>
+
+            <p>
+              I actively develop independent software projects
+              to explore new technologies, improve development
+              practices, and build practical solutions to
+              real-world problems.
+            </p>
+
+            <h3>CatchKeeper</h3>
+
+            <span class="product-label">
+              In Development
+            </span>
+
+            <p>
+              <strong>CatchKeeper</strong> is a fishing
+              intelligence platform designed to help anglers
+              record catches, organize fishing data, track
+              environmental conditions, and identify patterns
+              that can support better fishing decisions.
+            </p>
+
+            <p>
+              The platform is being developed for web and mobile
+              use, with features focused on catch management,
+              fishing analytics, mapping, and intelligent
+              fishing assistance.
+            </p>
+
+            <p>
+              CatchKeeper demonstrates the company's approach
+              to combining software development, database
+              management, user experience, and emerging
+              technologies into a practical application.
+            </p>
+
+            <p>
+              Independent product development is managed
+              separately from client projects.
+            </p>
+
+          </section>
+
+          <!-- Development approach -->
+          <section class="card">
+
+            <h2>How I Work</h2>
+
+            <p>
+              I take a service-first approach to software
+              development. Every project starts with understanding
+              the problem before recommending a solution.
+            </p>
+
+            <ul>
+              <li>Understand your business and its needs.</li>
+
+              <li>
+                Establish a clear project scope and pricing.
+              </li>
+
+              <li>
+                Build practical solutions with maintainability
+                in mind.
+              </li>
+
+              <li>
+                Test functionality before delivery.
+              </li>
+
+              <li>
+                Provide a clear handoff and optional ongoing
+                support.
+              </li>
+            </ul>
+
+            <p style="margin-top:14px;">
+              If you are not sure what you need, I will help
+              you identify the simplest option that meets
+              your goals.
+            </p>
+
+          </section>
+
+          <!-- Contact call to action -->
+          <section class="card">
+
+            <h2>Let's Build Something That Works</h2>
+
+            <p>
+              Whether you are starting a business, improving
+              an existing website, or looking for ways to
+              reduce repetitive work, Maxwell Software
+              Solutions LLC can help you explore practical
+              software solutions.
+            </p>
+
+            <div class="ctaRow">
+
+              <a class="btn primary" href="quote.html">
+                Get a Quote
+              </a>
+
+              <a class="btn" href="pricing.html">
+                View Pricing
+              </a>
+
+            </div>
+
+          </section>
+
         </div>
       </div>
-
-      <footer>
-        <div class="footer-row">
-          <div>Maxwell Software Solutions LLC · Ohio</div>
-          <div><a href="mailto:softwaresolutionsmaxwell@gmail.com">softwaresolutionsmaxwell@gmail.com</a></div>
-          <div><a href="policies.html">Policies</a> · © <span id="year"></span> Maxwell Software Solutions LLC</div>
-        </div>
-      </footer>
     </div>
   </main>
 
+  <!-- Website footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-row">
+
+        <div>
+          Maxwell Software Solutions LLC · Ohio ·
+          Small Business Websites &amp; Software
+        </div>
+
+        <div>
+          <a href="mailto:softwaresolutionsmaxwell@gmail.com">
+            softwaresolutionsmaxwell@gmail.com
+          </a>
+        </div>
+
+        <div>
+
+          <a href="about.html">About</a> ·
+
+          <a href="policies.html">Policies</a> ·
+
+          <button
+            type="button"
+            class="cookie-settings"
+            id="cookie-settings">
+            Cookie preferences
+          </button> ·
+
+          © <span id="year"></span>
+          Maxwell Software Solutions LLC
+
+        </div>
+
+      </div>
+    </div>
+  </footer>
+
+  <!-- Analytics preferences panel -->
+  <section
+    class="cookie-panel"
+    id="cookie-panel"
+    aria-labelledby="cookie-title"
+    hidden>
+
+    <h2 id="cookie-title">
+      Analytics preferences
+    </h2>
+
+    <p>
+      Optional Google Analytics helps us understand website
+      visits. You can accept or decline analytics and change
+      your choice at any time. See our
+      <a href="policies.html">policies</a>.
+    </p>
+
+    <div class="cookie-actions">
+
+      <button
+        type="button"
+        class="btn"
+        id="analytics-accept">
+        Accept analytics
+      </button>
+
+      <button
+        type="button"
+        class="btn"
+        id="analytics-decline">
+        Decline analytics
+      </button>
+
+    </div>
+
+  </section>
+
+  <!-- Automatic copyright year -->
   <script>
-    document.getElementById('year').textContent = new Date().getFullYear();
+    document.getElementById('year').textContent =
+      new Date().getFullYear();
   </script>
+
+  <!-- Google Analytics consent management -->
+  <script>
+    (() => {
+
+      const id = 'G-11BPZ542SC';
+      const key = 'mss-analytics-consent-v1';
+
+      const panel =
+        document.getElementById('cookie-panel');
+
+      const settings =
+        document.getElementById('cookie-settings');
+
+      let choice = null;
+      let loaded = false;
+
+      /* Retrieve saved visitor preference */
+      try {
+        choice = localStorage.getItem(key);
+      } catch (_) {}
+
+      /* Enable Google Analytics */
+      function enable() {
+
+        window['ga-disable-' + id] = false;
+
+        if (loaded) return;
+
+        loaded = true;
+
+        window.dataLayer = window.dataLayer || [];
+
+        window.gtag = function(){
+          window.dataLayer.push(arguments);
+        };
+
+        window.gtag('js', new Date());
+
+        window.gtag('config', id, {
+          allow_google_signals: false,
+          allow_ad_personalization_signals: false
+        });
+
+        const script =
+          document.createElement('script');
+
+        script.async = true;
+
+        script.src =
+          'https://www.googletagmanager.com/gtag/js?id=' + id;
+
+        document.head.appendChild(script);
+      }
+
+      /* Disable analytics and remove GA cookies */
+      function disable() {
+
+        window['ga-disable-' + id] = true;
+
+        for (const item of document.cookie.split(';')) {
+
+          const name = item.split('=')[0].trim();
+
+          if (
+            name === '_ga' ||
+            name.startsWith('_ga_')
+          ) {
+
+            for (const domain of [
+              '',
+              '; domain=' + location.hostname,
+              '; domain=.' + location.hostname
+            ]) {
+
+              document.cookie =
+                name + '=; Max-Age=0; path=/' + domain;
+            }
+          }
+        }
+      }
+
+      /* Save visitor preference */
+      function choose(value) {
+
+        choice = value;
+
+        try {
+          localStorage.setItem(key, value);
+        } catch (_) {}
+
+        if (value === 'accepted') {
+          enable();
+        } else {
+          disable();
+        }
+
+        panel.hidden = true;
+
+        settings.focus();
+      }
+
+      /* Accept analytics */
+      document
+        .getElementById('analytics-accept')
+        .addEventListener('click', () => {
+          choose('accepted');
+        });
+
+      /* Decline analytics */
+      document
+        .getElementById('analytics-decline')
+        .addEventListener('click', () => {
+          choose('declined');
+        });
+
+      /* Reopen preferences */
+      settings.addEventListener('click', () => {
+
+        panel.hidden = false;
+
+        document
+          .getElementById('analytics-accept')
+          .focus();
+      });
+
+      /* Apply saved preference */
+      if (choice === 'accepted') {
+        enable();
+      } else if (choice !== 'declined') {
+        disable();
+        panel.hidden = false;
+      } else {
+        disable();
+      }
+
+    })();
+  </script>
+
 </body>
 </html>
