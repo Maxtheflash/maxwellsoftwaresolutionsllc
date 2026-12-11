@@ -1,12 +1,24 @@
+
 <!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="Request a project quote from Maxwell Software Solutions LLC. Small business websites, software tools, automation, and IT consulting." />
+
+  <meta name="description" content="Request a personalized quote for website development, custom software, workflow automation, IT consulting, and technical support from Maxwell Software Solutions LLC." />
+
+  <link rel="canonical" href="https://maxwellsoftwaresolutionsllc.com/quote.html" />
+
   <title>Request a Quote | Maxwell Software Solutions LLC</title>
 
-  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <!-- Social sharing metadata -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Request a Quote | Maxwell Software Solutions LLC" />
+  <meta property="og:description" content="Tell us about your business needs and discover practical software and technology solutions." />
+  <meta property="og:url" content="https://maxwellsoftwaresolutionsllc.com/quote.html" />
+  <meta property="og:image" content="https://maxwellsoftwaresolutionsllc.com/assets/BannerLogo.png" />
+
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
 
   <style>
     :root{
@@ -14,400 +26,1800 @@
       --text:rgba(255,255,255,.92);
       --muted:rgba(255,255,255,.72);
       --line:rgba(255,255,255,.12);
+      --panel:rgba(255,255,255,.04);
+      --brand:#0ea5e9;
       --radius:18px;
-      --max:900px;
+      --max:1120px;
       --tap:44px;
-      --focus: rgba(14,165,233,.55);
-
-      /* Form control colors (fixes dropdown text readability) */
-      --control-bg: rgba(0,0,0,.25);
-      --control-border: rgba(255,255,255,.14);
-      --control-text: rgba(255,255,255,.92);
-      --control-muted: rgba(255,255,255,.72);
-      --option-bg: #0b1220;
-      --option-text: #ffffff;
     }
 
-    *{ box-sizing:border-box; }
-    html,body{ height:100%; }
-    html{ scroll-behavior:smooth; }
+    *{
+      box-sizing:border-box;
+    }
+
+    html{
+      scroll-behavior:smooth;
+      color-scheme:dark;
+    }
+
     body{
+      min-height:100vh;
       margin:0;
-      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;
+      font-family:ui-sans-serif, system-ui, -apple-system,
+        Segoe UI, Roboto, Helvetica, Arial;
       background:
-        radial-gradient(1200px 600px at 10% 10%, rgba(14,165,233,.20), transparent 60%),
-        radial-gradient(1200px 600px at 90% 0%, rgba(31,58,138,.25), transparent 55%),
+        radial-gradient(
+          1200px 600px at 10% 10%,
+          rgba(14,165,233,.20),
+          transparent 60%
+        ),
+        radial-gradient(
+          1200px 600px at 90% 0%,
+          rgba(31,58,138,.25),
+          transparent 55%
+        ),
         var(--bg);
       color:var(--text);
       line-height:1.6;
     }
 
-    a{ color:inherit; text-decoration:none; }
-    .container{ max-width:var(--max); margin:0 auto; padding: 0 20px; }
+    a{
+      color:inherit;
+      text-decoration:none;
+    }
+
+    button,
+    input,
+    select,
+    textarea{
+      font:inherit;
+    }
+
+    .container{
+      max-width:var(--max);
+      margin:0 auto;
+      padding:0 20px;
+    }
 
     /* Accessibility */
     .skip{
-      position:absolute; left:-999px; top:12px;
-      padding:10px 12px; border-radius:12px;
-      border:1px solid var(--line);
-      background:rgba(0,0,0,.85);
+      position:absolute;
+      left:-9999px;
+      top:12px;
+      padding:10px 12px;
+      border-radius:12px;
+      background:#111c30;
       color:var(--text);
       z-index:999;
     }
-    .skip:focus{ left:12px; outline:none; box-shadow:0 0 0 3px var(--focus); }
+
+    .skip:focus{
+      left:12px;
+    }
 
     :focus-visible{
-      outline:none;
-      box-shadow:0 0 0 3px var(--focus);
-      border-radius:12px;
+      outline:2px solid #38bdf8;
+      outline-offset:3px;
     }
 
-    /* Header */
+    [hidden]{
+      display:none !important;
+    }
+
+    /* Website header */
     header{
-      position: sticky; top:0; z-index:30;
-      backdrop-filter: blur(12px);
-      background: rgba(11,18,32,.72);
-      border-bottom: 1px solid var(--line);
+      position:sticky;
+      top:0;
+      z-index:30;
+      backdrop-filter:blur(12px);
+      background:rgba(11,18,32,.85);
+      border-bottom:1px solid var(--line);
     }
+
     .nav{
-      display:flex; align-items:center; justify-content:space-between;
-      padding:12px 0; gap:14px; flex-wrap:wrap;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      padding:12px 0;
+      gap:14px;
+      flex-wrap:wrap;
     }
+
     .brand{
-      display:flex; align-items:center; gap:12px;
-      min-width: 240px;
+      display:flex;
+      align-items:center;
+      gap:12px;
+      min-width:240px;
     }
+
     .brand img{
-      width:40px; height:40px; object-fit:contain;
+      width:40px;
+      height:40px;
+      object-fit:contain;
       border-radius:10px;
       background:rgba(255,255,255,.05);
       border:1px solid var(--line);
-      flex: 0 0 auto;
+      flex:0 0 auto;
     }
-    .brand .name{ display:flex; flex-direction:column; line-height:1.1; }
-    .brand .name strong{ font-size:14px; letter-spacing:.2px; }
-    .brand .name span{ font-size:12px; color:var(--muted); }
+
+    .brand .name{
+      display:flex;
+      flex-direction:column;
+      line-height:1.1;
+    }
+
+    .brand .name strong{
+      font-size:14px;
+      letter-spacing:.2px;
+    }
+
+    .brand .name span{
+      font-size:12px;
+      color:var(--muted);
+    }
 
     nav ul{
-      list-style:none; padding:0; margin:0;
-      display:flex; gap:6px; flex-wrap:wrap;
-      justify-content:center; align-items:center;
-    }
-    nav a{
-      font-size:13px; color:var(--muted);
-      padding:10px 10px; border-radius:12px;
-      border:1px solid transparent;
-      display:inline-block; min-height:var(--tap);
-    }
-    nav a:hover{ color:var(--text); border-color:var(--line); background:rgba(255,255,255,.04); }
-    nav a[aria-current="page"]{
-      color:var(--text);
-      border-color: rgba(255,255,255,.18);
-      background: rgba(255,255,255,.05);
+      list-style:none;
+      padding:0;
+      margin:0;
+      display:flex;
+      gap:6px;
+      flex-wrap:wrap;
+      justify-content:center;
+      align-items:center;
     }
 
+    nav a{
+      font-size:13px;
+      color:var(--muted);
+      padding:10px;
+      border-radius:12px;
+      border:1px solid transparent;
+      display:inline-flex;
+      align-items:center;
+      min-height:var(--tap);
+    }
+
+    nav a:hover{
+      color:var(--text);
+      border-color:var(--line);
+      background:rgba(255,255,255,.04);
+    }
+
+    nav a[aria-current="page"]{
+      color:var(--text);
+      border-color:rgba(255,255,255,.18);
+      background:rgba(255,255,255,.05);
+    }
+
+    /* Buttons */
     .btn{
       display:inline-flex;
       align-items:center;
       justify-content:center;
-      padding: 10px 14px;
+      padding:10px 16px;
       border-radius:14px;
       border:1px solid var(--line);
       background:rgba(255,255,255,.05);
       color:var(--text);
       font-weight:650;
-      cursor:pointer;
+      font-size:13px;
       min-height:var(--tap);
-      white-space: nowrap;
+      cursor:pointer;
+      text-align:center;
     }
-    .btn.primary{
-      border-color: rgba(14,165,233,.35);
-      background: linear-gradient(135deg, rgba(14,165,233,.18), rgba(31,58,138,.18));
-    }
-    .btn:hover{ border-color: rgba(255,255,255,.22); }
 
-    /* Page */
-    main{ padding: 28px 0 38px; }
+    .btn.primary{
+      border-color:rgba(14,165,233,.40);
+      background:linear-gradient(
+        135deg,
+        rgba(14,165,233,.20),
+        rgba(31,58,138,.20)
+      );
+    }
+
+    .btn:hover{
+      border-color:rgba(255,255,255,.28);
+      background-color:rgba(255,255,255,.07);
+    }
+
+    /* Main content */
+    main{
+      padding:38px 0 40px;
+    }
+
+    .page-content{
+      max-width:860px;
+      margin:0 auto;
+    }
+
+    .hero{
+      text-align:center;
+      margin-bottom:28px;
+    }
+
+    .banner{
+      width:min(620px, 92%);
+      height:auto;
+      display:block;
+      margin:0 auto 20px;
+    }
+
     h1{
-      margin:0 0 10px;
-      font-size: clamp(26px, 3vw, 38px);
+      margin:0 0 12px;
+      font-size:clamp(28px, 4vw, 42px);
+      line-height:1.15;
       letter-spacing:-.5px;
     }
+
     .lead{
+      max-width:70ch;
+      margin:0 auto 12px;
+      color:var(--muted);
+      font-size:15px;
+    }
+
+    .hero-note{
       margin:0;
-      color:var(--muted);
-      font-size:14px;
-      max-width: 80ch;
-    }
-
-    .card{
-      margin-top:20px;
-      padding:22px;
-      border-radius:var(--radius);
-      border:1px solid var(--line);
-      background: rgba(255,255,255,.04);
-    }
-
-    label{
-      display:block;
-      margin-top:14px;
+      color:#bae6fd;
       font-size:13px;
-      color:var(--muted);
     }
 
-    input, textarea, select{
+    /* Quote form */
+    .quote-form{
+      border:1px solid var(--line);
+      border-radius:var(--radius);
+      background:var(--panel);
+      padding:28px;
+    }
+
+    .form-section{
+      border:0;
+      padding:0;
+      margin:0 0 26px;
+      min-width:0;
+    }
+
+    .form-section legend{
       width:100%;
-      margin-top:6px;
-      padding:12px;
-      border-radius:14px;
-      border:1px solid var(--control-border);
-      background: var(--control-bg);
-      color: var(--control-text);
+      padding:0;
+      margin:0 0 8px;
+    }
+
+    .section-heading{
+      display:flex;
+      align-items:center;
+      gap:12px;
+      font-size:20px;
+      font-weight:700;
+      letter-spacing:-.3px;
+    }
+
+    .step-number{
+      display:grid;
+      place-items:center;
+      width:34px;
+      height:34px;
+      flex:0 0 auto;
+      border:1px solid rgba(14,165,233,.25);
+      border-radius:10px;
+      background:rgba(14,165,233,.10);
+      color:#bae6fd;
       font-size:14px;
-      outline:none;
+      font-weight:700;
     }
 
-    input::placeholder, textarea::placeholder{
-      color: rgba(255,255,255,.55);
+    .section-description{
+      margin:0 0 18px;
+      color:var(--muted);
+      font-size:13px;
     }
 
-    /* Dropdown readability fix */
-    select{
-      appearance: none;
-      -webkit-appearance: none;
-      -moz-appearance: none;
-      background-image:
-        linear-gradient(45deg, transparent 50%, rgba(255,255,255,.6) 50%),
-        linear-gradient(135deg, rgba(255,255,255,.6) 50%, transparent 50%);
-      background-position:
-        calc(100% - 18px) calc(50% - 2px),
-        calc(100% - 12px) calc(50% - 2px);
-      background-size: 6px 6px, 6px 6px;
-      background-repeat: no-repeat;
-      padding-right: 34px;
-    }
-    select option{
-      background: var(--option-bg);
-      color: var(--option-text);
+    .section-divider{
+      border:0;
+      border-top:1px solid var(--line);
+      margin:26px 0;
     }
 
-    textarea{ min-height:120px; resize:vertical; }
+    /* Service selection cards */
+    .service-options{
+      display:grid;
+      grid-template-columns:repeat(2, minmax(0, 1fr));
+      gap:12px;
+    }
+
+    .service-option{
+      position:relative;
+      display:flex;
+      align-items:flex-start;
+      gap:12px;
+      padding:16px;
+      border:1px solid var(--line);
+      border-radius:14px;
+      background:rgba(0,0,0,.15);
+      cursor:pointer;
+      transition:
+        border-color .15s ease,
+        background-color .15s ease;
+    }
+
+    .service-option:hover{
+      border-color:rgba(14,165,233,.45);
+      background:rgba(14,165,233,.05);
+    }
+
+    .service-option:has(input:checked){
+      border-color:#38bdf8;
+      background:rgba(14,165,233,.10);
+    }
+
+    .service-option:focus-within{
+      outline:2px solid #38bdf8;
+      outline-offset:2px;
+    }
+
+    .service-option input{
+      width:18px;
+      height:18px;
+      flex:0 0 auto;
+      margin:4px 0 0;
+      accent-color:#0ea5e9;
+    }
+
+    .service-content{
+      display:flex;
+      flex-direction:column;
+      gap:4px;
+      flex:1;
+    }
+
+    .service-content strong{
+      font-size:14px;
+      line-height:1.4;
+    }
+
+    .service-content span{
+      color:var(--muted);
+      font-size:12px;
+    }
+
+    /* Form controls */
+    .field{
+      display:flex;
+      flex-direction:column;
+      gap:6px;
+      min-width:0;
+    }
+
+    .field label{
+      font-size:13px;
+      font-weight:600;
+      color:var(--text);
+    }
+
+    .optional{
+      color:var(--muted);
+      font-size:12px;
+      font-weight:400;
+    }
+
+    .required{
+      color:#7dd3fc;
+    }
+
+    .field input,
+    .field textarea,
+    .field select{
+      width:100%;
+      min-height:46px;
+      padding:12px;
+      border:1px solid rgba(255,255,255,.16);
+      border-radius:12px;
+      background:#0b1220;
+      color:var(--text);
+      font-size:14px;
+    }
+
+    .field input::placeholder,
+    .field textarea::placeholder{
+      color:rgba(255,255,255,.50);
+    }
+
+    .field input:focus,
+    .field textarea:focus,
+    .field select:focus{
+      border-color:#38bdf8;
+    }
+
+    .field select{
+      cursor:pointer;
+    }
+
+    .field select option{
+      background:#0b1220;
+      color:#ffffff;
+    }
+
+    .field textarea{
+      min-height:150px;
+      resize:vertical;
+    }
 
     .grid2{
       display:grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 12px;
+      grid-template-columns:repeat(2, minmax(0, 1fr));
+      gap:16px;
     }
 
-    .checkbox-group{
-      margin-top:10px;
-      display:grid;
-      gap:8px;
+    .field-spacing{
+      margin-top:18px;
     }
-    .checkbox-group label{
-      display:flex;
-      align-items:center;
-      gap:10px;
-      font-size:14px;
-      color:var(--text);
-      margin-top: 0;
-    }
-    .checkbox-group input{ width:auto; margin:0; }
 
     .hint{
-      margin-top:10px;
-      color: var(--muted);
-      font-size: 12px;
+      margin:0;
+      color:var(--muted);
+      font-size:12px;
+    }
+
+    /* Submission area */
+    .submission{
+      padding:18px;
+      border:1px solid rgba(14,165,233,.20);
+      border-radius:14px;
+      background:rgba(14,165,233,.05);
+    }
+
+    .submission h2{
+      margin:0 0 8px;
+      font-size:16px;
+    }
+
+    .submission p{
+      margin:0 0 14px;
+      color:var(--muted);
+      font-size:13px;
     }
 
     .actions{
-      margin-top:18px;
       display:flex;
       gap:10px;
       flex-wrap:wrap;
     }
 
-    footer{
-      margin-top:28px;
-      padding-top:18px;
-      border-top:1px solid var(--line);
-      font-size:12px;
+    .actions .primary{
+      flex:1;
+    }
+
+    .privacy-note{
+      margin:14px 0 0;
       color:var(--muted);
-      display:flex;
-      justify-content:space-between;
-      flex-wrap:wrap;
-      gap:10px;
+      font-size:12px;
     }
 
-    @media (max-width: 720px){
-      .grid2{ grid-template-columns: 1fr; }
-      nav ul{ justify-content:flex-start; }
-      .brand{ min-width: unset; }
+    .privacy-note a,
+    .contact-note a{
+      color:#bae6fd;
+      text-decoration:underline;
+      overflow-wrap:anywhere;
+    }
+
+    .status{
+      margin:14px 0 0;
+      color:#bae6fd;
+      font-size:13px;
+    }
+
+    .preview{
+      margin-top:18px;
+    }
+
+    .preview label{
+      display:block;
+      margin-bottom:8px;
+      font-size:13px;
+      font-weight:600;
+    }
+
+    .preview textarea{
+      width:100%;
+      min-height:220px;
+      padding:12px;
+      border:1px solid var(--line);
+      border-radius:12px;
+      background:#0b1220;
+      color:var(--text);
+      resize:vertical;
+      font-size:13px;
+    }
+
+    /* What happens next */
+    .next-steps{
+      margin-top:24px;
+      padding:24px;
+      border:1px solid var(--line);
+      border-radius:var(--radius);
+      background:var(--panel);
+    }
+
+    .next-steps h2{
+      margin:0 0 20px;
+      text-align:center;
+      font-size:22px;
+    }
+
+    .steps-grid{
+      display:grid;
+      grid-template-columns:repeat(3, minmax(0, 1fr));
+      gap:20px;
+    }
+
+    .next-step{
+      text-align:center;
+    }
+
+    .next-step .step-number{
+      margin:0 auto 12px;
+    }
+
+    .next-step h3{
+      margin:0 0 6px;
+      font-size:15px;
+    }
+
+    .next-step p{
+      margin:0;
+      color:var(--muted);
+      font-size:13px;
+    }
+
+    /* Direct contact */
+    .contact-note{
+      margin-top:24px;
+      text-align:center;
+      color:var(--muted);
+      font-size:13px;
+    }
+
+    .contact-note p{
+      margin:6px 0;
+    }
+
+    /* Footer */
+    footer{
+      padding:18px 0 38px;
+      border-top:1px solid var(--line);
+      color:var(--muted);
+    }
+
+    .footer-row{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:14px;
+      flex-wrap:wrap;
+      font-size:12px;
+    }
+
+    .footer-row a{
+      color:var(--muted);
+      overflow-wrap:anywhere;
+    }
+
+    .footer-row a:hover{
+      color:var(--text);
+    }
+
+    /* Analytics preferences */
+    .cookie-panel{
+      position:fixed;
+      bottom:16px;
+      right:16px;
+      left:16px;
+      max-width:560px;
+      max-height:calc(100vh - 32px);
+      overflow-y:auto;
+      margin-left:auto;
+      padding:18px;
+      background:#111c30;
+      border:1px solid var(--line);
+      border-radius:var(--radius);
+      z-index:100;
+      box-shadow:0 8px 30px rgba(0,0,0,.4);
+    }
+
+    .cookie-panel h2{
+      margin:0 0 8px;
+      font-size:18px;
+    }
+
+    .cookie-panel p{
+      margin:0 0 12px;
+      font-size:14px;
+      color:var(--muted);
+    }
+
+    .cookie-panel a{
+      text-decoration:underline;
+    }
+
+    .cookie-actions{
+      display:flex;
+      gap:10px;
+      flex-wrap:wrap;
+    }
+
+    .cookie-settings{
+      font:inherit;
+      color:inherit;
+      background:none;
+      border:0;
+      padding:8px 0;
+      cursor:pointer;
+      text-decoration:underline;
+    }
+
+    /* Responsive layout */
+    @media (max-width:720px){
+
+      header{
+        position:relative;
+      }
+
+      .container{
+        padding:0 16px;
+      }
+
+      .brand{
+        min-width:unset;
+      }
+
+      nav ul{
+        justify-content:flex-start;
+      }
+
+      .nav .btn.primary{
+        width:100%;
+      }
+
+      main{
+        padding:26px 0 30px;
+      }
+
+      .quote-form{
+        padding:18px;
+      }
+
+      .service-options,
+      .grid2,
+      .steps-grid{
+        grid-template-columns:1fr;
+      }
+
+      .section-heading{
+        font-size:18px;
+      }
+
+      .actions{
+        flex-direction:column;
+      }
+
+      .actions .btn{
+        width:100%;
+      }
+
+      .next-steps{
+        padding:18px;
+      }
+
+      .next-step{
+        padding:10px 0;
+      }
+    }
+
+    @media (prefers-reduced-motion:reduce){
+
+      html{
+        scroll-behavior:auto;
+      }
+
+      .service-option{
+        transition:none;
+      }
     }
   </style>
+
+  <!-- Prevent analytics before consent -->
+  <script>
+    window['ga-disable-G-11BPZ542SC'] = true;
+  </script>
+
 </head>
 
 <body>
+
   <a class="skip" href="#main">Skip to content</a>
 
+  <!-- Website header -->
   <header>
     <div class="container">
       <div class="nav">
-        <a class="brand" href="index.html" aria-label="Maxwell Software Solutions LLC home">
-          <img src="assets/BusinessLogo.png" alt="Maxwell Software Solutions LLC logo" />
+
+        <a class="brand"
+           href="/"
+           aria-label="Maxwell Software Solutions LLC home">
+
+          <img
+            src="assets/BusinessLogo.png"
+            width="40"
+            height="40"
+            alt="Maxwell Software Solutions LLC logo"
+          />
+
           <div class="name">
             <strong>Maxwell Software Solutions LLC</strong>
             <span>Solution Software for Small Business</span>
           </div>
+
         </a>
 
         <nav aria-label="Primary">
           <ul>
-            <li><a href="pricing.html">Pricing</a></li>
-            <li><a href="quote.html" aria-current="page">Get a Quote</a></li>
+            <li><a href="/">Home</a></li>
             <li><a href="about.html">About</a></li>
+            <li><a href="pricing.html">Pricing</a></li>
+            <li>
+              <a href="quote.html" aria-current="page">
+                Get a Quote
+              </a>
+            </li>
           </ul>
         </nav>
 
-        <a class="btn primary" href="quote.html" aria-label="Get a Quote">Get a Quote</a>
+        <a class="btn primary" href="pricing.html">
+          View Pricing
+        </a>
+
       </div>
     </div>
   </header>
 
-  <main id="main">
-    <div class="container" style="padding-top: 26px;">
-      <h1>Request a Project Quote</h1>
-      <p class="lead">
-        Share a few details below and we’ll respond with next steps and a clear estimate.
-        This form opens your email app with a pre-filled message (no login required).
-      </p>
+  <!-- Main content -->
+  <main id="main" tabindex="-1">
+    <div class="container">
+      <div class="page-content">
 
-      <form class="card" onsubmit="sendQuote(event)">
-        <div class="grid2">
-          <label>
-            Name
-            <input id="name" name="name" autocomplete="name" placeholder="Your name" required>
-          </label>
+        <!-- Introduction -->
+        <section class="hero">
 
-          <label>
-            Email
-            <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
-          </label>
-        </div>
+          <img
+            class="banner"
+            src="assets/BannerLogo.png"
+            alt="Maxwell Software Solutions LLC"
+          />
 
-        <label style="margin-top:16px;">What type of project are you interested in?</label>
-        <div class="checkbox-group" role="group" aria-label="Project type">
-          <label><input type="checkbox" value="Website Design"> Website Design</label>
-          <label><input type="checkbox" value="Forms / Simple Tools"> Forms / Simple Tools</label>
-          <label><input type="checkbox" value="Automation / Workflow Help"> Automation / Workflow Help</label>
-          <label><input type="checkbox" value="Database Support"> Database Support</label>
-          <label><input type="checkbox" value="IT Consulting (Workstation Setup)"> IT Consulting (Workstation Setup)</label>
-          <label><input type="checkbox" id="otherCheck" value="Other"> Other</label>
-        </div>
+          <h1>Let's Talk About Your Project</h1>
 
-        <div id="otherWrap" style="display:none;">
-          <label>
-            Other (please describe)
-            <input id="otherText" placeholder="Briefly describe what you need">
-          </label>
-        </div>
+          <p class="lead">
+            Whether you need a new website, custom software,
+            help improving a business process, or technical
+            guidance, we're here to help you explore the
+            right solution.
+          </p>
 
-        <div class="grid2">
-          <label>
-            Estimated timeline
-            <select id="timeline" name="timeline">
-              <option>Flexible</option>
-              <option>1–2 weeks</option>
-              <option>2–4 weeks</option>
-              <option>Not sure yet</option>
-            </select>
-          </label>
+          <p class="hero-note">
+            No payment or commitment required to make an inquiry.
+          </p>
 
-          <label>
-            Budget range (optional)
-            <select id="budget" name="budget">
-              <option value="">Prefer not to say</option>
-              <option>Under $250</option>
-              <option>$250–$500</option>
-              <option>$500–$1,000</option>
-              <option>$1,000+</option>
-              <option>Not sure yet</option>
-            </select>
-          </label>
-        </div>
+        </section>
 
-        <label>
-          Project details
-          <textarea id="details" name="details" placeholder="What are you trying to accomplish? Any existing website or tools? Anything you want included?"></textarea>
-        </label>
+        <!-- Project inquiry form -->
+        <form class="quote-form" id="quote-form">
 
-        <p class="hint">
-          Tip: If you already have a domain/hosting provider or an existing website link, include it in the details.
-        </p>
+          <!-- SECTION 1: Services -->
+          <fieldset class="form-section">
 
-        <div class="actions">
-          <button class="btn primary" type="submit">Send Request</button>
-          <button class="btn" type="reset">Clear</button>
-        </div>
+            <legend>
+              <span class="section-heading">
+                <span class="step-number">1</span>
+                How can we help?
+              </span>
+            </legend>
 
-        <p class="hint" style="margin-top: 12px;">
-          If your email app doesn’t open, you can email us directly:
-          <a href="mailto:softwaresolutionsmaxwell@gmail.com" style="text-decoration:underline;">softwaresolutionsmaxwell@gmail.com</a>
-        </p>
-      </form>
+            <p class="section-description">
+              Select any services you are interested in.
+              It's okay if you're not sure what you need yet.
+            </p>
 
-      <footer>
-        <div>Maxwell Software Solutions LLC · Ohio</div>
-        <div><a href="policies.html">Policies</a></div>
-        <div>© <span id="year"></span> Maxwell Software Solutions LLC</div>
-      </footer>
+            <div class="service-options">
+
+              <label class="service-option">
+
+                <input
+                  type="checkbox"
+                  name="services"
+                  value="Website Development"
+                />
+
+                <span class="service-content">
+
+                  <strong>Website Development</strong>
+
+                  <span>
+                    Business websites, landing pages,
+                    redesigns, forms and integrations.
+                  </span>
+
+                </span>
+
+              </label>
+
+              <label class="service-option">
+
+                <input
+                  type="checkbox"
+                  name="services"
+                  value="Custom Software &amp; Automation"
+                />
+
+                <span class="service-content">
+
+                  <strong>
+                    Custom Software &amp; Automation
+                  </strong>
+
+                  <span>
+                    Applications, databases, dashboards
+                    and business workflow improvements.
+                  </span>
+
+                </span>
+
+              </label>
+
+              <label class="service-option">
+
+                <input
+                  type="checkbox"
+                  name="services"
+                  value="IT Consulting &amp; Support"
+                />
+
+                <span class="service-content">
+
+                  <strong>IT Consulting &amp; Support</strong>
+
+                  <span>
+                    Technical assistance, troubleshooting,
+                    maintenance and technology guidance.
+                  </span>
+
+                </span>
+
+              </label>
+
+              <label class="service-option">
+
+                <input
+                  type="checkbox"
+                  name="services"
+                  value="Help Me Find a Solution"
+                />
+
+                <span class="service-content">
+
+                  <strong>Help Me Find a Solution</strong>
+
+                  <span>
+                    Something else, a combination of services,
+                    or a problem you're not sure how to solve.
+                  </span>
+
+                </span>
+
+              </label>
+
+            </div>
+
+          </fieldset>
+
+          <hr class="section-divider" />
+
+          <!-- SECTION 2: Project details -->
+          <fieldset class="form-section">
+
+            <legend>
+              <span class="section-heading">
+                <span class="step-number">2</span>
+                Tell us about your project
+              </span>
+            </legend>
+
+            <p class="section-description">
+              You don't need to know the technical details.
+              Simply tell us what you would like to accomplish.
+            </p>
+
+            <div class="field">
+
+              <label for="details">
+                What would you like to accomplish?
+                <span class="required">*</span>
+              </label>
+
+              <textarea
+                id="details"
+                name="details"
+                required
+                maxlength="3000"
+                aria-describedby="details-hint"
+                placeholder="For example: I need a website for my business, I spend too much time manually entering information, or I need help organizing customer records."
+              ></textarea>
+
+              <p class="hint" id="details-hint">
+                Describe your goals, current challenges,
+                or any features you have in mind.
+              </p>
+
+            </div>
+
+            <div class="field field-spacing">
+
+              <label for="website">
+                Existing website
+                <span class="optional">(optional)</span>
+              </label>
+
+              <input
+                type="text"
+                id="website"
+                name="website"
+                inputmode="url"
+                maxlength="300"
+                placeholder="www.yourbusiness.com"
+              />
+
+              <p class="hint">
+                Include a website address if your project
+                involves an existing website or online system.
+              </p>
+
+            </div>
+
+            <div class="grid2 field-spacing">
+
+              <div class="field">
+
+                <label for="budget">
+                  Estimated budget
+                  <span class="optional">(optional)</span>
+                </label>
+
+                <select id="budget" name="budget">
+
+                  <option value="Not sure yet">
+                    Not sure yet
+                  </option>
+
+                  <option value="Under $500">
+                    Under $500
+                  </option>
+
+                  <option value="$500 - $1,000">
+                    $500 – $1,000
+                  </option>
+
+                  <option value="$1,000 - $2,500">
+                    $1,000 – $2,500
+                  </option>
+
+                  <option value="$2,500 - $5,000">
+                    $2,500 – $5,000
+                  </option>
+
+                  <option value="$5,000 - $10,000">
+                    $5,000 – $10,000
+                  </option>
+
+                  <option value="$10,000+">
+                    $10,000+
+                  </option>
+
+                  <option value="Hourly or ongoing support">
+                    Hourly or ongoing support
+                  </option>
+
+                  <option value="Prefer not to say">
+                    Prefer not to say
+                  </option>
+
+                </select>
+
+              </div>
+
+              <div class="field">
+
+                <label for="timeline">
+                  Desired timeline
+                  <span class="optional">(optional)</span>
+                </label>
+
+                <select id="timeline" name="timeline">
+
+                  <option value="Flexible">
+                    Flexible
+                  </option>
+
+                  <option value="As soon as possible">
+                    As soon as possible
+                  </option>
+
+                  <option value="Within 2 weeks">
+                    Within 2 weeks
+                  </option>
+
+                  <option value="Within 1 month">
+                    Within 1 month
+                  </option>
+
+                  <option value="Within 1 - 3 months">
+                    Within 1–3 months
+                  </option>
+
+                  <option value="More than 3 months">
+                    More than 3 months
+                  </option>
+
+                  <option value="Just exploring options">
+                    Just exploring options
+                  </option>
+
+                </select>
+
+              </div>
+
+            </div>
+
+            <p class="hint field-spacing">
+              Budget and timeline selections help guide our
+              recommendations. They do not establish a final
+              price or guaranteed delivery date.
+            </p>
+
+          </fieldset>
+
+          <hr class="section-divider" />
+
+          <!-- SECTION 3: Contact information -->
+          <fieldset class="form-section">
+
+            <legend>
+              <span class="section-heading">
+                <span class="step-number">3</span>
+                How can we reach you?
+              </span>
+            </legend>
+
+            <p class="section-description">
+              Provide your contact information so we can
+              discuss your project and recommend next steps.
+            </p>
+
+            <div class="grid2">
+
+              <div class="field">
+
+                <label for="name">
+                  Your name
+                  <span class="required">*</span>
+                </label>
+
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  autocomplete="name"
+                  maxlength="100"
+                  placeholder="First and last name"
+                  required
+                />
+
+              </div>
+
+              <div class="field">
+
+                <label for="email">
+                  Email address
+                  <span class="required">*</span>
+                </label>
+
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  autocomplete="email"
+                  maxlength="254"
+                  placeholder="you@example.com"
+                  required
+                />
+
+              </div>
+
+              <div class="field">
+
+                <label for="business">
+                  Business name
+                  <span class="optional">(optional)</span>
+                </label>
+
+                <input
+                  type="text"
+                  id="business"
+                  name="business"
+                  autocomplete="organization"
+                  maxlength="150"
+                  placeholder="Your business name"
+                />
+
+              </div>
+
+              <div class="field">
+
+                <label for="phone">
+                  Phone number
+                  <span class="optional">(optional)</span>
+                </label>
+
+                <input
+                  type="tel"
+                  id="phone"
+                  name="phone"
+                  autocomplete="tel"
+                  maxlength="40"
+                  placeholder="Your phone number"
+                />
+
+              </div>
+
+            </div>
+
+            <p class="hint field-spacing">
+              Fields marked with an asterisk (*) are required.
+            </p>
+
+          </fieldset>
+
+          <!-- Submission -->
+          <section class="submission">
+
+            <h2>Ready to discuss your project?</h2>
+
+            <p>
+              Prepare your request to open a pre-filled message
+              in your email application. Review the message
+              and send it to us when you're ready.
+            </p>
+
+            <div class="actions">
+
+              <button
+                class="btn primary"
+                type="submit">
+                Prepare Email Request
+              </button>
+
+              <button
+                class="btn"
+                type="button"
+                id="copy-request">
+                Copy Request
+              </button>
+
+            </div>
+
+            <p
+              class="status"
+              id="form-status"
+              role="status"
+              aria-live="polite"
+              hidden>
+            </p>
+
+            <!-- Manual copy fallback -->
+            <div class="preview" id="request-preview" hidden>
+
+              <label for="preview-text">
+                Your prepared request
+              </label>
+
+              <textarea
+                id="preview-text"
+                readonly>
+              </textarea>
+
+              <p class="hint">
+                Copy this message into your preferred email
+                service and send it to
+                softwaresolutionsmaxwell@gmail.com.
+              </p>
+
+            </div>
+
+          </section>
+
+          <p class="privacy-note">
+            Your form details are used to prepare your email
+            request locally in your browser. Please do not
+            include passwords, payment information, or other
+            sensitive data. Review our
+            <a href="policies.html">Privacy Policy</a>
+            for more information.
+          </p>
+
+          <noscript>
+            <p class="privacy-note">
+              JavaScript is required to prepare this form.
+              Please email us directly at
+              <a href="mailto:softwaresolutionsmaxwell@gmail.com">
+                softwaresolutionsmaxwell@gmail.com
+              </a>.
+            </p>
+          </noscript>
+
+        </form>
+
+        <!-- What happens next -->
+        <section class="next-steps">
+
+          <h2>What Happens Next?</h2>
+
+          <div class="steps-grid">
+
+            <div class="next-step">
+
+              <span class="step-number">1</span>
+
+              <h3>Review</h3>
+
+              <p>
+                We review your request to understand
+                your business needs and project goals.
+              </p>
+
+            </div>
+
+            <div class="next-step">
+
+              <span class="step-number">2</span>
+
+              <h3>Discuss</h3>
+
+              <p>
+                We follow up to clarify requirements,
+                explore options and discuss potential solutions.
+              </p>
+
+            </div>
+
+            <div class="next-step">
+
+              <span class="step-number">3</span>
+
+              <h3>Estimate</h3>
+
+              <p>
+                If the project is a good fit, we prepare
+                an estimate based on the agreed requirements.
+              </p>
+
+            </div>
+
+          </div>
+
+        </section>
+
+        <!-- Alternative contact -->
+        <section class="contact-note">
+
+          <p>
+            Prefer to contact us directly?
+          </p>
+
+          <p>
+            <a href="mailto:softwaresolutionsmaxwell@gmail.com">
+              softwaresolutionsmaxwell@gmail.com
+            </a>
+          </p>
+
+          <p>
+            Want to explore our services first?
+            <a href="pricing.html">
+              View Services &amp; Pricing
+            </a>
+          </p>
+
+        </section>
+
+      </div>
     </div>
   </main>
 
+  <!-- Website footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-row">
+
+        <div>
+          Maxwell Software Solutions LLC · Ohio ·
+          Small Business Websites &amp; Software
+        </div>
+
+        <div>
+          <a href="mailto:softwaresolutionsmaxwell@gmail.com">
+            softwaresolutionsmaxwell@gmail.com
+          </a>
+        </div>
+
+        <div>
+
+          <a href="about.html">About</a> ·
+
+          <a href="policies.html">Policies</a> ·
+
+          <button
+            type="button"
+            class="cookie-settings"
+            id="cookie-settings">
+            Cookie preferences
+          </button> ·
+
+          © <span id="year"></span>
+          Maxwell Software Solutions LLC
+
+        </div>
+
+      </div>
+    </div>
+  </footer>
+
+  <!-- Analytics preferences panel -->
+  <section
+    class="cookie-panel"
+    id="cookie-panel"
+    aria-labelledby="cookie-title"
+    hidden>
+
+    <h2 id="cookie-title">
+      Analytics preferences
+    </h2>
+
+    <p>
+      Optional Google Analytics helps us understand website
+      visits. You can accept or decline analytics and change
+      your choice at any time. See our
+      <a href="policies.html">policies</a>.
+    </p>
+
+    <div class="cookie-actions">
+
+      <button
+        type="button"
+        class="btn"
+        id="analytics-accept">
+        Accept analytics
+      </button>
+
+      <button
+        type="button"
+        class="btn"
+        id="analytics-decline">
+        Decline analytics
+      </button>
+
+    </div>
+
+  </section>
+
+  <!-- Copyright year -->
   <script>
-    document.getElementById('year').textContent = new Date().getFullYear();
+    document.getElementById('year').textContent =
+      new Date().getFullYear();
+  </script>
 
-    const otherCheck = document.getElementById('otherCheck');
-    const otherWrap = document.getElementById('otherWrap');
-    const otherText = document.getElementById('otherText');
+  <!-- Quote form functionality -->
+  <script>
+    (() => {
 
-    otherCheck.addEventListener('change', () => {
-      otherWrap.style.display = otherCheck.checked ? 'block' : 'none';
-      if (!otherCheck.checked) otherText.value = '';
-    });
+      const recipient =
+        'softwaresolutionsmaxwell@gmail.com';
 
-    function sendQuote(e){
-      e.preventDefault();
+      const subject =
+        'Project Inquiry - Maxwell Software Solutions';
 
-      const name = document.getElementById('name').value.trim();
-      const email = document.getElementById('email').value.trim();
-      const timeline = document.getElementById('timeline').value;
-      const budget = document.getElementById('budget').value;
-      const details = document.getElementById('details').value.trim();
+      const form =
+        document.getElementById('quote-form');
 
-      let services = [...document.querySelectorAll('input[type=checkbox]:checked')]
-        .map(cb => cb.value);
+      const copyButton =
+        document.getElementById('copy-request');
 
-      if (otherCheck.checked && otherText.value.trim()){
-        services = services.filter(s => s !== 'Other');
-        services.push(`Other: ${otherText.value.trim()}`);
+      const status =
+        document.getElementById('form-status');
+
+      const preview =
+        document.getElementById('request-preview');
+
+      const previewText =
+        document.getElementById('preview-text');
+
+      const nameInput =
+        document.getElementById('name');
+
+      const detailsInput =
+        document.getElementById('details');
+
+      /* Display a helpful status message */
+      function showStatus(message){
+
+        status.textContent = message;
+        status.hidden = false;
       }
 
-      const servicesLine = services.length ? services.join(', ') : 'Not specified';
+      /* Validate required fields */
+      function validateForm(){
 
-      const subject = encodeURIComponent('Quote Request - Maxwell Software Solutions');
-      const body = encodeURIComponent(
-        `Name: ${name}\n` +
-        `Email: ${email}\n` +
-        `Services: ${servicesLine}\n` +
-        `Timeline: ${timeline}\n` +
-        `Budget: ${budget || 'Prefer not to say'}\n\n` +
-        `Details:\n${details || ''}`
+        nameInput.setCustomValidity(
+          nameInput.value.trim()
+            ? ''
+            : 'Please enter your name.'
+        );
+
+        detailsInput.setCustomValidity(
+          detailsInput.value.trim()
+            ? ''
+            : 'Please describe what you would like to accomplish.'
+        );
+
+        return form.reportValidity();
+      }
+
+      nameInput.addEventListener('input', () => {
+        nameInput.setCustomValidity('');
+      });
+
+      detailsInput.addEventListener('input', () => {
+        detailsInput.setCustomValidity('');
+      });
+
+      /* Prepare a readable project inquiry */
+      function buildRequest(){
+
+        const data = new FormData(form);
+
+        const value = name =>
+          String(data.get(name) || '').trim();
+
+        const services = data.getAll('services');
+
+        const serviceList = services.length
+          ? services.map(service => '- ' + service).join('\n')
+          : '- Not sure yet';
+
+        return [
+          'Hello Maxwell Software Solutions,',
+          '',
+          'I would like to discuss a potential project.',
+          '',
+          'CONTACT INFORMATION',
+          '------------------------------',
+          'Name: ' + value('name'),
+          'Email: ' + value('email'),
+          'Business: ' + (
+            value('business') || 'Not provided'
+          ),
+          'Phone: ' + (
+            value('phone') || 'Not provided'
+          ),
+          '',
+          'SERVICES OF INTEREST',
+          '------------------------------',
+          serviceList,
+          '',
+          'PROJECT INFORMATION',
+          '------------------------------',
+          'Existing website: ' + (
+            value('website') || 'Not provided'
+          ),
+          'Estimated budget: ' + value('budget'),
+          'Desired timeline: ' + value('timeline'),
+          '',
+          'PROJECT DETAILS',
+          '------------------------------',
+          value('details'),
+          '',
+          'Thank you,',
+          value('name')
+        ].join('\n');
+      }
+
+      /* Show the prepared message */
+      function showPreview(message){
+
+        previewText.value = message;
+        preview.hidden = false;
+      }
+
+      /* Prepare the email */
+      form.addEventListener('submit', event => {
+
+        event.preventDefault();
+
+        if (!validateForm()) return;
+
+        const message = buildRequest();
+
+        showPreview(message);
+
+        const mailto =
+          'mailto:' + recipient +
+          '?subject=' + encodeURIComponent(subject) +
+          '&body=' + encodeURIComponent(
+            message.replace(/\r?\n/g, '\r\n')
+          );
+
+        /* Long email URLs may fail in some clients */
+        if (mailto.length > 1800){
+
+          showStatus(
+            'Your request is ready. Because the message ' +
+            'is lengthy, please use Copy Request and ' +
+            'paste it into your preferred email service.'
+          );
+
+          return;
+        }
+
+        showStatus(
+          'Your email request is ready. Review and send ' +
+          'it from your email application. If your email ' +
+          'application does not open, use Copy Request.'
+        );
+
+        window.location.href = mailto;
+
+      });
+
+      /* Copy request for webmail users */
+      copyButton.addEventListener('click', async () => {
+
+        if (!validateForm()) return;
+
+        const message = buildRequest();
+
+        const clipboardText =
+          'To: ' + recipient + '\n' +
+          'Subject: ' + subject + '\n\n' +
+          message;
+
+        showPreview(clipboardText);
+
+        try {
+
+          await navigator.clipboard.writeText(
+            clipboardText
+          );
+
+          showStatus(
+            'Request copied. Open your preferred email ' +
+            'service, paste the request, and send it to ' +
+            recipient + '.'
+          );
+
+        } catch (_) {
+
+          previewText.focus();
+          previewText.select();
+
+          showStatus(
+            'Your request is ready below. Copy the ' +
+            'selected text and paste it into your email.'
+          );
+        }
+
+      });
+
+      /* Prevent an outdated preview after edits */
+      form.addEventListener('input', event => {
+
+        if (event.target === previewText) return;
+
+        preview.hidden = true;
+        status.hidden = true;
+
+      });
+
+    })();
+  </script>
+
+  <!-- Google Analytics consent management -->
+  <script>
+    (() => {
+
+      const id = 'G-11BPZ542SC';
+      const key = 'mss-analytics-consent-v1';
+
+      const panel =
+        document.getElementById('cookie-panel');
+
+      const settings =
+        document.getElementById('cookie-settings');
+
+      const acceptButton =
+        document.getElementById('analytics-accept');
+
+      const declineButton =
+        document.getElementById('analytics-decline');
+
+      let choice = null;
+      let loaded = false;
+      let previousFocus = null;
+
+      /* Retrieve saved visitor preference */
+      try {
+        choice = localStorage.getItem(key);
+      } catch (_) {}
+
+      /* Enable optional analytics */
+      function enable(){
+
+        window['ga-disable-' + id] = false;
+
+        if (loaded) return;
+
+        loaded = true;
+
+        window.dataLayer = window.dataLayer || [];
+
+        window.gtag = function(){
+          window.dataLayer.push(arguments);
+        };
+
+        window.gtag('js', new Date());
+
+        /*
+          Only configure standard page measurement.
+          Never include quote form field values.
+        */
+        window.gtag('config', id, {
+          allow_google_signals: false,
+          allow_ad_personalization_signals: false,
+          page_location:
+            location.origin + location.pathname
+        });
+
+        const script =
+          document.createElement('script');
+
+        script.async = true;
+
+        script.src =
+          'https://www.googletagmanager.com/gtag/js?id=' + id;
+
+        script.onerror = () => {
+          loaded = false;
+          script.remove();
+        };
+
+        document.head.appendChild(script);
+      }
+
+      /* Disable analytics and remove GA cookies */
+      function disable(){
+
+        window['ga-disable-' + id] = true;
+
+        for (const item of document.cookie.split(';')){
+
+          const name = item.split('=')[0].trim();
+
+          if (
+            name === '_ga' ||
+            name.startsWith('_ga_')
+          ){
+
+            for (const domain of [
+              '',
+              '; domain=' + location.hostname,
+              '; domain=.' + location.hostname
+            ]){
+
+              document.cookie =
+                name + '=; Max-Age=0; path=/' + domain;
+            }
+          }
+        }
+      }
+
+      /* Save visitor preference */
+      function choose(value){
+
+        choice = value;
+
+        try {
+          localStorage.setItem(key, value);
+        } catch (_) {}
+
+        if (value === 'accepted'){
+          enable();
+        } else {
+          disable();
+        }
+
+        panel.hidden = true;
+
+        if (previousFocus){
+          previousFocus.focus();
+        }
+      }
+
+      /* Reopen preferences */
+      function openPreferences(){
+
+        previousFocus = document.activeElement;
+
+        panel.hidden = false;
+
+        acceptButton.focus();
+      }
+
+      acceptButton.addEventListener('click', () => {
+        choose('accepted');
+      });
+
+      declineButton.addEventListener('click', () => {
+        choose('declined');
+      });
+
+      settings.addEventListener(
+        'click',
+        openPreferences
       );
 
-      window.location.href = `mailto:softwaresolutionsmaxwell@gmail.com?subject=${subject}&body=${body}`;
-    }
+      /* Apply saved preference */
+      if (choice === 'accepted'){
+
+        enable();
+
+      } else if (choice === 'declined'){
+
+        disable();
+
+      } else {
+
+        disable();
+        panel.hidden = false;
+      }
+
+      /* Synchronize preferences between tabs */
+      window.addEventListener('storage', event => {
+
+        if (event.key !== key) return;
+
+        choice = event.newValue;
+
+        if (choice === 'accepted'){
+
+          enable();
+          panel.hidden = true;
+
+        } else {
+
+          disable();
+          panel.hidden = choice === 'declined';
+        }
+
+      });
+
+    })();
   </script>
+
 </body>
 </html>
-
