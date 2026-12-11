@@ -1,455 +1,1353 @@
+
 <!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="Affordable pricing for small business websites, software tools, automation, and monthly support from Maxwell Software Solutions LLC." />
-  <title>Pricing | Maxwell Software Solutions LLC</title>
 
-  <!-- Favicon -->
-  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <meta name="description" content="Transparent pricing for website development, custom software, workflow automation, database solutions, IT consulting, and ongoing support from Maxwell Software Solutions LLC." />
+
+  <link rel="canonical" href="https://maxwellsoftwaresolutionsllc.com/pricing.html" />
+
+  <title>Services &amp; Pricing | Maxwell Software Solutions LLC</title>
+
+  <!-- Social sharing metadata -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Services &amp; Pricing | Maxwell Software Solutions LLC" />
+  <meta property="og:description" content="Affordable, professional website development, custom software, automation, and IT consulting tailored to your business." />
+  <meta property="og:url" content="https://maxwellsoftwaresolutionsllc.com/pricing.html" />
+  <meta property="og:image" content="https://maxwellsoftwaresolutionsllc.com/assets/BannerLogo.png" />
+
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
 
   <style>
     :root{
       --bg:#0b1220;
       --text:rgba(255,255,255,.92);
-      --muted:rgba(255,255,255,.70);
-      --line:rgba(255,255,255,.10);
-      --panel:rgba(255,255,255,.03);
+      --muted:rgba(255,255,255,.72);
+      --line:rgba(255,255,255,.12);
+      --panel:rgba(255,255,255,.04);
       --brand:#0ea5e9;
-      --shadow:0 10px 26px rgba(0,0,0,.28);
       --radius:18px;
-      --max: 980px;
-      --tap: 44px;
-      --focus: rgba(14,165,233,.55);
+      --max:1120px;
+      --tap:44px;
     }
-    *{ box-sizing:border-box; }
-    html,body{ height:100%; scroll-behavior:smooth; }
+
+    *{
+      box-sizing:border-box;
+    }
+
+    html{
+      scroll-behavior:smooth;
+    }
+
     body{
+      min-height:100vh;
       margin:0;
-      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;
+      font-family:ui-sans-serif, system-ui, -apple-system,
+        Segoe UI, Roboto, Helvetica, Arial;
       background:
-        radial-gradient(900px 500px at 15% 10%, rgba(14,165,233,.18), transparent 60%),
-        radial-gradient(900px 500px at 90% 0%, rgba(31,58,138,.22), transparent 55%),
+        radial-gradient(
+          1200px 600px at 10% 10%,
+          rgba(14,165,233,.20),
+          transparent 60%
+        ),
+        radial-gradient(
+          1200px 600px at 90% 0%,
+          rgba(31,58,138,.25),
+          transparent 55%
+        ),
         var(--bg);
       color:var(--text);
-      line-height:1.55;
+      line-height:1.6;
     }
-    a{ color:inherit; text-decoration:none; }
-    .container{ max-width: var(--max); margin:0 auto; padding: 0 20px; }
+
+    a{
+      color:inherit;
+      text-decoration:none;
+    }
+
+    .container{
+      max-width:var(--max);
+      margin:0 auto;
+      padding:0 20px;
+    }
 
     /* Accessibility */
     .skip{
-      position:absolute; left:-999px; top:12px;
-      padding:10px 12px; border-radius:12px;
-      border:1px solid var(--line);
-      background:rgba(0,0,0,.85);
+      position:absolute;
+      left:-9999px;
+      top:12px;
+      padding:10px 12px;
+      border-radius:12px;
+      background:#111c30;
       color:var(--text);
       z-index:999;
     }
-    .skip:focus{ left:12px; outline:none; box-shadow:0 0 0 3px var(--focus); }
-    :focus-visible{ outline:none; box-shadow:0 0 0 3px var(--focus); border-radius:12px; }
 
-    header{
-      position: sticky;
-      top:0;
-      z-index:50;
-      backdrop-filter: blur(12px);
-      background: rgba(11,18,32,.62);
-      border-bottom: 1px solid var(--line);
+    .skip:focus{
+      left:12px;
     }
-    .topbar{
+
+    :focus-visible{
+      outline:2px solid #38bdf8;
+      outline-offset:3px;
+      border-radius:8px;
+    }
+
+    /* Header */
+    header{
+      position:sticky;
+      top:0;
+      z-index:30;
+      backdrop-filter:blur(12px);
+      background:rgba(11,18,32,.85);
+      border-bottom:1px solid var(--line);
+    }
+
+    .nav{
       display:flex;
       align-items:center;
       justify-content:space-between;
+      padding:12px 0;
       gap:14px;
-      padding: 12px 0;
-      flex-wrap: wrap;
+      flex-wrap:wrap;
     }
+
     .brand{
       display:flex;
       align-items:center;
-      gap:10px;
-      min-width: 220px;
+      gap:12px;
+      min-width:240px;
     }
-    .mark{
-      width: 38px;
-      height: 38px;
-      border-radius: 12px;
-      border: 1px solid var(--line);
-      background: rgba(255,255,255,.04);
-      display:grid;
-      place-items:center;
-      font-weight: 800;
-      letter-spacing: .5px;
-      user-select:none;
+
+    .brand img{
+      width:40px;
+      height:40px;
+      object-fit:contain;
+      border-radius:10px;
+      background:rgba(255,255,255,.05);
+      border:1px solid var(--line);
+      flex:0 0 auto;
     }
-    .brandtext{ display:flex; flex-direction:column; line-height:1.1; }
-    .brandtext strong{ font-size: 14px; }
-    .brandtext span{ font-size: 12px; color: var(--muted); }
+
+    .brand .name{
+      display:flex;
+      flex-direction:column;
+      line-height:1.1;
+    }
+
+    .brand .name strong{
+      font-size:14px;
+      letter-spacing:.2px;
+    }
+
+    .brand .name span{
+      font-size:12px;
+      color:var(--muted);
+    }
 
     nav ul{
       list-style:none;
-      margin:0;
       padding:0;
+      margin:0;
       display:flex;
-      gap: 6px;
-      flex-wrap: wrap;
-    }
-    nav a{
-      font-size: 13px;
-      color: var(--muted);
-      padding: 10px 10px;
-      border-radius: 12px;
-      border: 1px solid transparent;
-      display:inline-block;
-      min-height: var(--tap);
-    }
-    nav a:hover{
-      color: var(--text);
-      background: rgba(255,255,255,.04);
-      border-color: var(--line);
-    }
-    nav a[aria-current="page"]{
-      color: var(--text);
-      border-color: rgba(255,255,255,.18);
-      background: rgba(255,255,255,.05);
+      gap:6px;
+      flex-wrap:wrap;
+      justify-content:center;
+      align-items:center;
     }
 
+    nav a{
+      font-size:13px;
+      color:var(--muted);
+      padding:10px;
+      border-radius:12px;
+      border:1px solid transparent;
+      display:inline-flex;
+      align-items:center;
+      min-height:var(--tap);
+    }
+
+    nav a:hover{
+      color:var(--text);
+      border-color:var(--line);
+      background:rgba(255,255,255,.04);
+    }
+
+    nav a[aria-current="page"]{
+      color:var(--text);
+      border-color:rgba(255,255,255,.18);
+      background:rgba(255,255,255,.05);
+    }
+
+    /* Buttons */
     .btn{
       display:inline-flex;
       align-items:center;
       justify-content:center;
-      padding: 10px 14px;
-      border-radius: 14px;
-      border: 1px solid var(--line);
-      background: rgba(255,255,255,.05);
-      color: var(--text);
-      font-weight: 650;
-      font-size: 13px;
-      min-height: var(--tap);
+      padding:10px 14px;
+      border-radius:14px;
+      border:1px solid var(--line);
+      background:rgba(255,255,255,.05);
+      color:var(--text);
+      font-family:inherit;
+      font-weight:650;
+      font-size:13px;
+      min-height:var(--tap);
       cursor:pointer;
-      white-space: nowrap;
+      text-align:center;
     }
-    .btn.primary{
-      border-color: rgba(14,165,233,.40);
-      background: linear-gradient(135deg, rgba(14,165,233,.18), rgba(31,58,138,.18));
-    }
-    .btn:hover{ border-color: rgba(255,255,255,.22); }
 
-    main{ padding: 42px 0 28px; }
+    .btn.primary{
+      border-color:rgba(14,165,233,.35);
+      background:linear-gradient(
+        135deg,
+        rgba(14,165,233,.18),
+        rgba(31,58,138,.18)
+      );
+    }
+
+    .btn:hover{
+      border-color:rgba(255,255,255,.28);
+      background-color:rgba(255,255,255,.07);
+    }
+
+    /* Main page */
+    main{
+      padding:38px 0 40px;
+    }
+
+    .hero{
+      text-align:center;
+      margin-bottom:30px;
+    }
 
     .banner{
-      width: min(820px, 100%);
-      height: auto;
+      width:min(720px, 92%);
+      height:auto;
       display:block;
-      margin: 0 auto 18px;
+      margin:0 auto 18px;
     }
+
     h1{
-      margin: 10px 0 10px;
-      font-size: clamp(28px, 3.2vw, 44px);
-      line-height: 1.10;
-      letter-spacing: -.5px;
-      text-align:center;
+      margin:0 0 12px;
+      font-size:clamp(28px, 3.2vw, 44px);
+      line-height:1.15;
+      letter-spacing:-.5px;
     }
+
     .lead{
-      margin: 0 auto 18px;
-      max-width: 78ch;
-      color: var(--muted);
-      font-size: 15px;
-      text-align:center;
+      margin:0 auto 12px;
+      max-width:75ch;
+      color:var(--muted);
+      font-size:15px;
     }
 
-    .panel{
-      border: 1px solid rgba(255,255,255,.10);
-      background: var(--panel);
-      border-radius: 20px;
-      padding: 18px;
-      box-shadow: var(--shadow);
+    .hero-note{
+      color:var(--muted);
+      font-size:13px;
+      margin:0;
     }
 
-    .sectionTitle{
+    /* Three primary service categories */
+    .services-grid{
+      display:grid;
+      grid-template-columns:repeat(3, minmax(0, 1fr));
+      gap:16px;
+      align-items:stretch;
+    }
+
+    .service-card{
+      display:flex;
+      flex-direction:column;
+      padding:22px;
+      border:1px solid var(--line);
+      border-radius:var(--radius);
+      background:var(--panel);
+      min-width:0;
+    }
+
+    .service-icon{
+      width:48px;
+      height:48px;
+      display:grid;
+      place-items:center;
+      margin-bottom:16px;
+      border:1px solid rgba(14,165,233,.25);
+      border-radius:12px;
+      background:rgba(14,165,233,.08);
+      color:#7dd3fc;
+    }
+
+    .service-icon svg{
+      width:25px;
+      height:25px;
+    }
+
+    .service-card h2{
+      margin:0 0 10px;
+      font-size:21px;
+      line-height:1.3;
+      letter-spacing:-.3px;
+    }
+
+    .service-description{
+      margin:0 0 18px;
+      color:var(--muted);
+      font-size:14px;
+    }
+
+    .price-label{
+      color:var(--muted);
+      font-size:12px;
+      margin:0;
+    }
+
+    .price{
+      margin:0;
+      font-size:36px;
+      font-weight:800;
+      line-height:1.3;
+      letter-spacing:-1px;
+    }
+
+    .price-unit{
+      font-size:14px;
+      font-weight:500;
+      color:var(--muted);
+      letter-spacing:0;
+    }
+
+    .price-context{
+      margin:4px 0 18px;
+      font-size:12px;
+      color:var(--muted);
+    }
+
+    .service-card hr{
+      border:0;
+      border-top:1px solid var(--line);
+      margin:0 0 18px;
+    }
+
+    .service-card h3{
+      margin:0 0 10px;
+      font-size:14px;
+    }
+
+    .service-list{
+      margin:0 0 20px;
+      padding-left:19px;
+      color:var(--muted);
+      font-size:13px;
+    }
+
+    .service-list li{
+      margin:8px 0;
+    }
+
+    /* Example pricing */
+    .rates{
+      margin:0 0 18px;
+    }
+
+    .rate-row{
       display:flex;
       justify-content:space-between;
-      gap:14px;
-      flex-wrap: wrap;
       align-items:baseline;
-      margin: 6px 0 12px;
-    }
-    .sectionTitle h2{
-      margin:0;
-      font-size: 16px;
-      letter-spacing: -.2px;
-    }
-    .sectionTitle p{
-      margin:0;
-      color: var(--muted);
-      font-size: 13px;
+      gap:12px;
+      padding:10px 0;
+      border-bottom:1px solid var(--line);
     }
 
-    .grid{
+    .rate-row:last-child{
+      border-bottom:0;
+    }
+
+    .rate-row dt{
+      font-size:13px;
+      color:var(--muted);
+    }
+
+    .rate-row dd{
+      margin:0;
+      text-align:right;
+      font-size:13px;
+      font-weight:650;
+      color:var(--text);
+      flex-shrink:0;
+    }
+
+    .custom-note{
+      margin:0 0 18px;
+      padding:12px;
+      border:1px solid rgba(14,165,233,.15);
+      border-radius:12px;
+      background:rgba(14,165,233,.05);
+      color:var(--muted);
+      font-size:12px;
+    }
+
+    .service-card .btn{
+      width:100%;
+      margin-top:auto;
+    }
+
+    /* Custom project call to action */
+    .project-panel{
+      margin-top:24px;
+      padding:30px 24px;
+      text-align:center;
+      border:1px solid rgba(14,165,233,.22);
+      border-radius:var(--radius);
+      background:linear-gradient(
+        135deg,
+        rgba(14,165,233,.08),
+        rgba(31,58,138,.08)
+      );
+    }
+
+    .project-panel h2{
+      margin:0 0 10px;
+      font-size:24px;
+      letter-spacing:-.3px;
+    }
+
+    .project-panel p{
+      max-width:75ch;
+      margin:0 auto 16px;
+      color:var(--muted);
+      font-size:14px;
+    }
+
+    /* Pricing information */
+    .pricing-info{
+      margin-top:24px;
+      padding:24px;
+      border:1px solid var(--line);
+      border-radius:var(--radius);
+      background:var(--panel);
+    }
+
+    .pricing-info h2{
+      margin:0 0 16px;
+      font-size:20px;
+    }
+
+    .info-grid{
       display:grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 14px;
+      grid-template-columns:repeat(2, minmax(0, 1fr));
+      gap:20px;
     }
-    .card{
-      border: 1px solid rgba(255,255,255,.10);
-      background: rgba(0,0,0,.12);
-      border-radius: 18px;
-      padding: 16px;
-    }
-    .card h3{
+
+    .info-item h3{
       margin:0 0 6px;
-      font-size: 14px;
-      letter-spacing: -.2px;
-    }
-    .price{
-      font-size: 22px;
-      font-weight: 800;
-      margin: 0 0 8px;
-      letter-spacing: -.3px;
-    }
-    .muted{ color: var(--muted); font-size: 13px; margin: 0 0 10px; }
-    ul{ margin:0; padding-left: 18px; color: var(--muted); font-size: 13px; }
-    li{ margin: 6px 0; }
-
-    .twoCol{
-      display:grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 14px;
-      margin-top: 14px;
+      font-size:14px;
     }
 
-    .ctaRow{
-      display:flex;
-      gap: 10px;
-      flex-wrap: wrap;
-      margin-top: 14px;
+    .info-item p{
+      margin:0;
+      color:var(--muted);
+      font-size:13px;
     }
 
-    .note{
-      margin-top: 12px;
-      color: var(--muted);
-      font-size: 12px;
+    .pricing-note{
+      margin:18px auto 0;
+      max-width:85ch;
+      color:var(--muted);
+      font-size:12px;
+      text-align:center;
     }
 
+    /* Footer */
     footer{
-      margin-top: 22px;
-      border-top: 1px solid var(--line);
-      color: var(--muted);
-      padding: 22px 0 40px;
+      padding:18px 0 38px;
+      border-top:1px solid var(--line);
+      color:var(--muted);
     }
-    .foot{
+
+    .footer-row{
       display:flex;
       align-items:center;
       justify-content:space-between;
-      gap: 14px;
-      flex-wrap: wrap;
-      font-size: 12px;
+      gap:14px;
+      flex-wrap:wrap;
+      font-size:12px;
     }
 
-    @media (max-width: 920px){
-      .grid{ grid-template-columns: 1fr; }
-      .twoCol{ grid-template-columns: 1fr; }
-      nav ul{ justify-content:flex-start; }
+    .footer-row a{
+      color:var(--muted);
+      overflow-wrap:anywhere;
+    }
+
+    .footer-row a:hover{
+      color:var(--text);
+    }
+
+    /* Analytics preferences */
+    .cookie-panel{
+      position:fixed;
+      bottom:16px;
+      right:16px;
+      left:16px;
+      max-width:560px;
+      max-height:calc(100vh - 32px);
+      overflow-y:auto;
+      margin-left:auto;
+      padding:18px;
+      background:#111c30;
+      border:1px solid var(--line);
+      border-radius:var(--radius);
+      z-index:100;
+      box-shadow:0 8px 30px rgba(0,0,0,.4);
+    }
+
+    .cookie-panel[hidden]{
+      display:none;
+    }
+
+    .cookie-panel h2{
+      margin:0 0 8px;
+      font-size:18px;
+    }
+
+    .cookie-panel p{
+      margin:0 0 12px;
+      font-size:14px;
+      color:var(--muted);
+    }
+
+    .cookie-panel a{
+      text-decoration:underline;
+    }
+
+    .cookie-actions{
+      display:flex;
+      gap:10px;
+      flex-wrap:wrap;
+    }
+
+    .cookie-settings{
+      font:inherit;
+      color:inherit;
+      background:none;
+      border:0;
+      padding:8px 0;
+      cursor:pointer;
+      text-decoration:underline;
+    }
+
+    /* Responsive layout */
+    @media (max-width:960px){
+
+      .services-grid{
+        grid-template-columns:1fr;
+      }
+
+      .service-card{
+        padding:24px;
+      }
+    }
+
+    @media (max-width:720px){
+
+      .container{
+        padding:0 16px;
+      }
+
+      header{
+        position:relative;
+      }
+
+      nav ul{
+        justify-content:flex-start;
+      }
+
+      .brand{
+        min-width:unset;
+      }
+
+      .nav .btn.primary{
+        width:100%;
+      }
+
+      main{
+        padding:26px 0 30px;
+      }
+
+      .info-grid{
+        grid-template-columns:1fr;
+      }
+
+      .service-card{
+        padding:18px;
+      }
+
+      .project-panel{
+        padding:24px 18px;
+      }
+
+      .pricing-info{
+        padding:18px;
+      }
+    }
+
+    /* Reduced motion */
+    @media (prefers-reduced-motion:reduce){
+      html{
+        scroll-behavior:auto;
+      }
     }
   </style>
+
+  <!-- Prevent analytics before consent -->
+  <script>
+    window['ga-disable-G-11BPZ542SC'] = true;
+  </script>
+
 </head>
+
 <body>
+
   <a class="skip" href="#main">Skip to content</a>
 
+  <!-- Website header -->
   <header>
     <div class="container">
-      <div class="topbar">
-        <a class="brand" href="index.html" aria-label="Home">
-          <div class="mark">M</div>
-          <div class="brandtext">
+      <div class="nav">
+
+        <a class="brand"
+           href="/"
+           aria-label="Maxwell Software Solutions LLC home">
+
+          <img
+            src="assets/BusinessLogo.png"
+            width="40"
+            height="40"
+            alt="Maxwell Software Solutions LLC logo"
+          />
+
+          <div class="name">
             <strong>Maxwell Software Solutions LLC</strong>
             <span>Solution Software for Small Business</span>
           </div>
+
         </a>
 
         <nav aria-label="Primary">
           <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="pricing.html" aria-current="page">Pricing</a></li>
-            <li><a href="quote.html">Get a Quote</a></li>
+            <li><a href="/">Home</a></li>
             <li><a href="about.html">About</a></li>
+            <li>
+              <a href="pricing.html" aria-current="page">
+                Pricing
+              </a>
+            </li>
+            <li><a href="quote.html">Get a Quote</a></li>
           </ul>
         </nav>
 
-        <a class="btn primary" href="quote.html">Get a Quote</a>
+        <a class="btn primary" href="quote.html">
+          Get a Quote
+        </a>
+
       </div>
     </div>
   </header>
 
-  <main id="main">
+  <!-- Main content -->
+  <main id="main" tabindex="-1">
     <div class="container">
-      <img class="banner" src="assets/BannerLogo.png" alt="Maxwell Software Solutions LLC" onerror="this.style.display='none';" />
 
-      <h1>Pricing</h1>
-      <p class="lead">
-        Simple, starter-friendly pricing for small businesses. Final quotes depend on confirmed scope, content, and turnaround time.
-        If you’re not sure what you need, request a quote and we’ll recommend the best option.
-      </p>
+      <!-- Page introduction -->
+      <section class="hero">
 
-      <div class="panel">
-        <!-- Website Packages -->
-        <div class="sectionTitle">
-          <h2>Website Design Packages</h2>
-          <p>Clean, mobile-friendly websites built to generate inquiries.</p>
-        </div>
+        <img
+          class="banner"
+          src="assets/BannerLogo.png"
+          alt="Maxwell Software Solutions LLC"
+        />
 
-        <div class="grid" aria-label="Website packages">
-          <div class="card">
-            <h3>Starter Website</h3>
-            <p class="muted">Best for new businesses or a simple online presence.</p>
-            <p class="price">$149</p>
-            <ul>
-              <li>1 professionally designed page</li>
-              <li>Mobile-friendly, responsive layout</li>
-              <li>Core sections (about, services, contact)</li>
-              <li>Contact link or simple form</li>
-              <li>Basic SEO setup (titles + descriptions)</li>
-            </ul>
-          </div>
+        <h1>Practical Solutions. Transparent Pricing.</h1>
 
-          <div class="card">
-            <h3>Standard Website</h3>
-            <p class="muted">Most popular option for local businesses.</p>
-            <p class="price">$249</p>
-            <ul>
-              <li>2 professionally designed pages</li>
-              <li>Mobile-friendly, responsive layout</li>
-              <li>Clear navigation and content structure</li>
-              <li>Contact form</li>
-              <li>Basic SEO setup</li>
-              <li>Improved layout for services or pricing</li>
-            </ul>
-          </div>
-
-          <div class="card">
-            <h3>Business Website</h3>
-            <p class="muted">Ideal for growing businesses that need more space.</p>
-            <p class="price">$399</p>
-            <ul>
-              <li>3 professionally designed pages</li>
-              <li>Mobile-friendly, responsive layout</li>
-              <li>Clear content organization</li>
-              <li>Contact form</li>
-              <li>Basic SEO setup</li>
-              <li>Launch checklist + clean handoff</li>
-            </ul>
-          </div>
-        </div>
-
-        <p class="note">
-          Optional add-ons (quoted as needed): additional pages, advanced forms, booking/scheduling integrations, content writing or cleanup,
-          image sourcing/optimization, extended SEO, and third-party integrations.
+        <p class="lead">
+          Professional technology solutions built around
+          your business, your goals, and your budget.
+          From establishing an online presence to developing
+          custom software and improving daily operations,
+          we help businesses find solutions that work.
         </p>
 
-        <div class="ctaRow">
-          <a class="btn primary" href="quote.html">Request a Quote</a>
-          <a class="btn" href="index.html">Back to Home</a>
-        </div>
+        <p class="hero-note">
+          Serving Ohio and remote clients.
+          Every project begins with understanding your needs.
+        </p>
 
-        <!-- Monthly Support -->
-        <div class="sectionTitle" style="margin-top: 28px;">
-          <h2>Monthly Support Plans</h2>
-          <p>Lightweight help for updates, fixes, and small improvements.</p>
-        </div>
+      </section>
 
-        <div class="grid" aria-label="Support plans">
-          <div class="card">
-            <h3>Basic Support</h3>
-            <p class="muted">Best for small updates and peace of mind.</p>
-            <p class="price">$50 <span style="font-size:12px; color:var(--muted); font-weight:650;">/ month</span></p>
-            <ul>
-              <li>Minor content edits (text/images)</li>
-              <li>Basic troubleshooting</li>
-              <li>General guidance</li>
-            </ul>
+      <!-- Three primary service categories -->
+      <div class="services-grid">
+
+        <!-- SERVICE 1: Website Development -->
+        <section class="service-card">
+
+          <div class="service-icon" aria-hidden="true">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.7"
+              stroke-linecap="round"
+              stroke-linejoin="round">
+
+              <circle cx="12" cy="12" r="10" />
+              <path d="M2 12h20" />
+              <ellipse cx="12" cy="12" rx="4" ry="10" />
+
+            </svg>
           </div>
 
-          <div class="card">
-            <h3>Standard Support</h3>
-            <p class="muted">For ongoing changes and small improvements.</p>
-            <p class="price">$125 <span style="font-size:12px; color:var(--muted); font-weight:650;">/ month</span></p>
-            <ul>
-              <li>Everything in Basic</li>
-              <li>More frequent updates</li>
-              <li>Small feature tweaks (scoped as needed)</li>
-            </ul>
-          </div>
+          <h2>Website Development</h2>
 
-          <div class="card">
-            <h3>Priority Support</h3>
-            <p class="muted">Faster response and higher-priority queue.</p>
-            <p class="price">$200 <span style="font-size:12px; color:var(--muted); font-weight:650;">/ month</span></p>
-            <ul>
-              <li>Everything in Standard</li>
-              <li>Faster response window</li>
-              <li>Higher-priority requests</li>
-              <li>Proactive improvements (scoped)</li>
-            </ul>
-          </div>
-        </div>
-
-        <p class="note">Support plans are intended for small changes. Larger features and new builds are quoted separately.</p>
-
-        <!-- IT Consulting -->
-        <div class="sectionTitle" style="margin-top: 28px;">
-          <h2>IT Consulting</h2>
-          <p>Professional workstation setup and small business tech guidance.</p>
-        </div>
-
-        <div class="card" aria-label="IT consulting">
-          <p class="muted" style="margin:0;">
-            IT consulting is available to support small business technology needs, including workstation setup and configuration,
-            software guidance, and general troubleshooting. Engagements are scoped to your requirements and budget.
-            Contact us to discuss your needs and receive a customized estimate.
+          <p class="service-description">
+            Establish a professional online presence with
+            clean, responsive websites designed around
+            your business and its customers.
           </p>
-        </div>
 
-        <!-- Hosting & Domains -->
-        <div class="sectionTitle" style="margin-top: 28px;">
-          <h2>Hosting & Domains</h2>
-          <p>Hosting is typically billed directly by the provider.</p>
-        </div>
+          <p class="price-label">Starting at</p>
 
-        <div class="card" aria-label="Hosting and domains">
-          <p class="muted" style="margin:0 0 10px;">
-            If you already have hosting, we can deploy to your existing setup. If you need hosting, we’ll recommend an affordable provider and help you launch.
-            Hosting and domain costs are usually pass-through charges (you pay the provider).
+          <p class="price">$599</p>
+
+          <p class="price-context">
+            Single-page website
           </p>
-          <ul>
-            <li>Domain name: typically $10–$20/year (varies by domain)</li>
-            <li>Basic hosting: depends on provider and plan</li>
-            <li>Optional setup help: quoted if needed</li>
+
+          <hr />
+
+          <h3>Available Services</h3>
+
+          <ul class="service-list">
+            <li>Small business websites</li>
+            <li>Landing pages</li>
+            <li>Website redesigns and improvements</li>
+            <li>Mobile-friendly development</li>
+            <li>Contact and inquiry forms</li>
+            <li>Search engine optimization foundations</li>
+            <li>Hosting and domain configuration</li>
+            <li>Third-party website integrations</li>
           </ul>
-          <p class="note">If you want “done-for-you” setup, include it when you request a quote.</p>
-        </div>
 
-        <p class="note">
-          Final pricing is always confirmed after scope is reviewed. We keep everything clear and agreed upon before work begins.
-        </p>
+          <h3>Example Starting Prices</h3>
+
+          <dl class="rates">
+
+            <div class="rate-row">
+              <dt>Single-page website</dt>
+              <dd>$599</dd>
+            </div>
+
+            <div class="rate-row">
+              <dt>Business website (up to 5 pages)</dt>
+              <dd>$1,499</dd>
+            </div>
+
+            <div class="rate-row">
+              <dt>Website redesign</dt>
+              <dd>$899</dd>
+            </div>
+
+            <div class="rate-row">
+              <dt>Advanced websites</dt>
+              <dd>Custom quote</dd>
+            </div>
+
+          </dl>
+
+          <p class="custom-note">
+            Larger websites, advanced functionality,
+            e-commerce requirements, booking systems,
+            content creation, and specialized integrations
+            require an individual project estimate.
+          </p>
+
+          <a class="btn primary" href="quote.html">
+            Request a Website Quote
+          </a>
+
+        </section>
+
+        <!-- SERVICE 2: Custom Software & Automation -->
+        <section class="service-card">
+
+          <div class="service-icon" aria-hidden="true">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.7"
+              stroke-linecap="round"
+              stroke-linejoin="round">
+
+              <path d="m8 6-6 6 6 6" />
+              <path d="m16 6 6 6-6 6" />
+              <path d="m14 4-4 16" />
+
+            </svg>
+          </div>
+
+          <h2>Custom Software &amp; Automation</h2>
+
+          <p class="service-description">
+            Reduce repetitive work, improve organization,
+            and solve business challenges with practical
+            software built around your workflow.
+          </p>
+
+          <p class="price-label">Starting at</p>
+
+          <p class="price">$350</p>
+
+          <p class="price-context">
+            Small, clearly scoped automation projects
+          </p>
+
+          <hr />
+
+          <h3>Available Services</h3>
+
+          <ul class="service-list">
+            <li>Custom web and desktop applications</li>
+            <li>Business workflow automation</li>
+            <li>Database design and development</li>
+            <li>Reporting tools and dashboards</li>
+            <li>Internal business management tools</li>
+            <li>Data processing and organization</li>
+            <li>API and system integrations</li>
+            <li>Existing software improvements</li>
+          </ul>
+
+          <h3>Example Starting Prices</h3>
+
+          <dl class="rates">
+
+            <div class="rate-row">
+              <dt>Workflow automation</dt>
+              <dd>$350</dd>
+            </div>
+
+            <div class="rate-row">
+              <dt>Database design and setup</dt>
+              <dd>$500</dd>
+            </div>
+
+            <div class="rate-row">
+              <dt>Custom business tools</dt>
+              <dd>$750</dd>
+            </div>
+
+            <div class="rate-row">
+              <dt>Custom applications</dt>
+              <dd>$1,500</dd>
+            </div>
+
+            <div class="rate-row">
+              <dt>Advanced systems</dt>
+              <dd>Custom quote</dd>
+            </div>
+
+          </dl>
+
+          <p class="custom-note">
+            Software projects vary considerably in
+            complexity. Applications requiring user
+            accounts, multiple integrations, advanced
+            security, complex databases, or specialized
+            functionality are individually scoped and quoted.
+          </p>
+
+          <a class="btn primary" href="quote.html">
+            Request a Software Quote
+          </a>
+
+        </section>
+
+        <!-- SERVICE 3: IT Consulting & Support -->
+        <section class="service-card">
+
+          <div class="service-icon" aria-hidden="true">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.7"
+              stroke-linecap="round"
+              stroke-linejoin="round">
+
+              <rect x="3" y="3" width="18" height="13" rx="2" />
+              <path d="M8 21h8" />
+              <path d="M12 16v5" />
+              <path d="m8 9 2 2 5-5" />
+
+            </svg>
+          </div>
+
+          <h2>IT Consulting &amp; Support</h2>
+
+          <p class="service-description">
+            Receive practical technical guidance,
+            troubleshooting, and ongoing support to help
+            keep your business technology working effectively.
+          </p>
+
+          <p class="price-label">Starting at</p>
+
+          <p class="price">
+            $65<span class="price-unit"> / hour</span>
+          </p>
+
+          <p class="price-context">
+            Consulting and technical support
+          </p>
+
+          <hr />
+
+          <h3>Available Services</h3>
+
+          <ul class="service-list">
+            <li>Small business IT consulting</li>
+            <li>Computer and software troubleshooting</li>
+            <li>Workstation setup and configuration</li>
+            <li>Technology recommendations</li>
+            <li>Website maintenance and updates</li>
+            <li>Application maintenance</li>
+            <li>Technical documentation</li>
+            <li>Ongoing business technology support</li>
+          </ul>
+
+          <h3>Example Starting Prices</h3>
+
+          <dl class="rates">
+
+            <div class="rate-row">
+              <dt>IT consulting</dt>
+              <dd>$65/hr</dd>
+            </div>
+
+            <div class="rate-row">
+              <dt>Technical support</dt>
+              <dd>$65/hr</dd>
+            </div>
+
+            <div class="rate-row">
+              <dt>Website maintenance</dt>
+              <dd>$99/mo</dd>
+            </div>
+
+            <div class="rate-row">
+              <dt>Ongoing software support</dt>
+              <dd>$199/mo</dd>
+            </div>
+
+            <div class="rate-row">
+              <dt>Larger IT projects</dt>
+              <dd>Custom quote</dd>
+            </div>
+
+          </dl>
+
+          <p class="custom-note">
+            Monthly support plans are tailored to the
+            systems being supported, included service
+            hours, and expected workload. Larger projects
+            and new features are quoted separately.
+          </p>
+
+          <a class="btn primary" href="quote.html">
+            Request IT Services
+          </a>
+
+        </section>
+
       </div>
 
-      <footer>
-        <div class="foot">
-          <div>Maxwell Software Solutions LLC | Ohio</div>
-          <div><a href="mailto:softwaresolutionsmaxwell@gmail.com">softwaresolutionsmaxwell@gmail.com</a></div>
-          <div>
-            <a href="policies.html">Policies</a> · © <span id="year"></span> Maxwell Software Solutions LLC
+      <!-- Custom project inquiries -->
+      <section class="project-panel">
+
+        <h2>Don't See Exactly What You Need?</h2>
+
+        <p>
+          Every business operates differently. Our capabilities
+          extend beyond the services listed above, and many
+          projects combine website development, software,
+          automation, databases, and technical consulting.
+        </p>
+
+        <p>
+          Whether you have a detailed project in mind or
+          simply a business problem you would like to solve,
+          tell us what you are trying to accomplish.
+          We will review your requirements and determine
+          whether we can provide a practical solution.
+        </p>
+
+        <a class="btn primary" href="quote.html">
+          Discuss Your Project
+        </a>
+
+      </section>
+
+      <!-- General pricing information -->
+      <section class="pricing-info">
+
+        <h2>How Our Pricing Works</h2>
+
+        <div class="info-grid">
+
+          <div class="info-item">
+
+            <h3>Transparent Estimates</h3>
+
+            <p>
+              Published prices are starting points for
+              clearly defined services. Final pricing
+              depends on project scope, complexity,
+              requirements, and delivery expectations.
+            </p>
+
           </div>
+
+          <div class="info-item">
+
+            <h3>Custom Project Quotes</h3>
+
+            <p>
+              Projects requiring specialized development,
+              advanced functionality, or multiple services
+              receive an individualized estimate before
+              work begins.
+            </p>
+
+          </div>
+
+          <div class="info-item">
+
+            <h3>Flexible Support Options</h3>
+
+            <p>
+              Choose hourly assistance, project-based
+              services, or an ongoing support agreement
+              based on your business needs. Monthly plans
+              are optional and have defined service limits.
+            </p>
+
+          </div>
+
+          <div class="info-item">
+
+            <h3>Hosting, Domains &amp; Licensing</h3>
+
+            <p>
+              Hosting, domain registration, third-party
+              subscriptions, software licensing, and
+              external service fees are separate unless
+              specifically included in your written quote.
+            </p>
+
+          </div>
+
+          <div class="info-item">
+
+            <h3>Project Scope &amp; Changes</h3>
+
+            <p>
+              Deliverables, revisions, timelines, and
+              project requirements are established before
+              development begins. Additional requests
+              may require a revised estimate.
+            </p>
+
+          </div>
+
+          <div class="info-item">
+
+            <h3>Payment Arrangements</h3>
+
+            <p>
+              Payment schedules and any required deposits
+              are outlined in the applicable quote,
+              invoice, or service agreement before
+              work begins.
+            </p>
+
+          </div>
+
         </div>
-      </footer>
+
+      </section>
+
+      <p class="pricing-note">
+        All prices are listed in USD and represent
+        starting estimates rather than guaranteed project
+        totals. Services are subject to availability,
+        confirmed requirements, and written agreement.
+        Applicable taxes and third-party costs are
+        separate unless otherwise stated.
+      </p>
+
     </div>
   </main>
 
+  <!-- Website footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-row">
+
+        <div>
+          Maxwell Software Solutions LLC · Ohio ·
+          Small Business Websites &amp; Software
+        </div>
+
+        <div>
+          <a href="mailto:softwaresolutionsmaxwell@gmail.com">
+            softwaresolutionsmaxwell@gmail.com
+          </a>
+        </div>
+
+        <div>
+
+          <a href="about.html">About</a> ·
+
+          <a href="policies.html">Policies</a> ·
+
+          <button
+            type="button"
+            class="cookie-settings"
+            id="cookie-settings">
+            Cookie preferences
+          </button> ·
+
+          © <span id="year"></span>
+          Maxwell Software Solutions LLC
+
+        </div>
+
+      </div>
+    </div>
+  </footer>
+
+  <!-- Analytics preferences panel -->
+  <section
+    class="cookie-panel"
+    id="cookie-panel"
+    aria-labelledby="cookie-title"
+    hidden>
+
+    <h2 id="cookie-title">
+      Analytics preferences
+    </h2>
+
+    <p>
+      Optional Google Analytics helps us understand website
+      visits. You can accept or decline analytics and change
+      your choice at any time. See our
+      <a href="policies.html">policies</a>.
+    </p>
+
+    <div class="cookie-actions">
+
+      <button
+        type="button"
+        class="btn"
+        id="analytics-accept">
+        Accept analytics
+      </button>
+
+      <button
+        type="button"
+        class="btn"
+        id="analytics-decline">
+        Decline analytics
+      </button>
+
+    </div>
+
+  </section>
+
+  <!-- Automatic copyright year -->
   <script>
-    document.getElementById('year').textContent = new Date().getFullYear();
+    document.getElementById('year').textContent =
+      new Date().getFullYear();
   </script>
+
+  <!-- Google Analytics consent management -->
+  <script>
+    (() => {
+
+      const id = 'G-11BPZ542SC';
+      const key = 'mss-analytics-consent-v1';
+
+      const panel =
+        document.getElementById('cookie-panel');
+
+      const settings =
+        document.getElementById('cookie-settings');
+
+      const acceptButton =
+        document.getElementById('analytics-accept');
+
+      const declineButton =
+        document.getElementById('analytics-decline');
+
+      let choice = null;
+      let loaded = false;
+      let previousFocus = null;
+
+      /* Retrieve saved preference */
+      try {
+        choice = localStorage.getItem(key);
+      } catch (_) {}
+
+      /* Enable Google Analytics */
+      function enable() {
+
+        window['ga-disable-' + id] = false;
+
+        if (loaded) return;
+
+        loaded = true;
+
+        window.dataLayer = window.dataLayer || [];
+
+        window.gtag = function(){
+          window.dataLayer.push(arguments);
+        };
+
+        window.gtag('js', new Date());
+
+        window.gtag('config', id, {
+          allow_google_signals: false,
+          allow_ad_personalization_signals: false
+        });
+
+        const script =
+          document.createElement('script');
+
+        script.async = true;
+
+        script.src =
+          'https://www.googletagmanager.com/gtag/js?id=' + id;
+
+        script.onerror = () => {
+          loaded = false;
+          script.remove();
+        };
+
+        document.head.appendChild(script);
+      }
+
+      /* Disable analytics and remove GA cookies */
+      function disable() {
+
+        window['ga-disable-' + id] = true;
+
+        for (const item of document.cookie.split(';')) {
+
+          const name = item.split('=')[0].trim();
+
+          if (
+            name === '_ga' ||
+            name.startsWith('_ga_')
+          ) {
+
+            for (const domain of [
+              '',
+              '; domain=' + location.hostname,
+              '; domain=.' + location.hostname
+            ]) {
+
+              document.cookie =
+                name + '=; Max-Age=0; path=/' + domain;
+            }
+          }
+        }
+      }
+
+      /* Save visitor preference */
+      function choose(value) {
+
+        choice = value;
+
+        try {
+          localStorage.setItem(key, value);
+        } catch (_) {}
+
+        if (value === 'accepted') {
+          enable();
+        } else {
+          disable();
+        }
+
+        panel.hidden = true;
+
+        if (previousFocus) {
+          previousFocus.focus();
+        }
+      }
+
+      /* Open preferences */
+      function openPreferences() {
+
+        previousFocus = document.activeElement;
+
+        panel.hidden = false;
+
+        acceptButton.focus();
+      }
+
+      acceptButton.addEventListener('click', () => {
+        choose('accepted');
+      });
+
+      declineButton.addEventListener('click', () => {
+        choose('declined');
+      });
+
+      settings.addEventListener(
+        'click',
+        openPreferences
+      );
+
+      /* Apply saved preference */
+      if (choice === 'accepted') {
+        enable();
+      } else if (choice === 'declined') {
+        disable();
+      } else {
+        disable();
+        panel.hidden = false;
+      }
+
+      /* Synchronize preferences between tabs */
+      window.addEventListener('storage', event => {
+
+        if (event.key !== key) return;
+
+        choice = event.newValue;
+
+        if (choice === 'accepted') {
+          enable();
+          panel.hidden = true;
+        } else {
+          disable();
+          panel.hidden = choice === 'declined';
+        }
+
+      });
+
+    })();
+  </script>
+
 </body>
 </html>
-
